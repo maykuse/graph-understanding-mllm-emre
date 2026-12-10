@@ -1,0 +1,182 @@
+condition,layout,subset,images,graphs,accuracy,ci_low,ci_high,ci_method
+Default,all available,all,4020,1340,49.6,47.46,51.72,graph bootstrap
+Default,all available,directed,2010,670,40.8,38.01,43.58,graph bootstrap
+Default,all available,undirected,2010,670,58.41,55.37,61.34,graph bootstrap
+Default,all available,directed stars,402,134,30.85,25.62,36.07,graph bootstrap
+Default,all available,directed ER,402,134,49.75,43.28,56.22,graph bootstrap
+Default,all available,held-out graphs,3120,1040,49.52,47.15,51.92,graph bootstrap
+Default,fdp,all,1340,1340,45.0,42.35,47.67,Wilson
+Default,neato,all,1340,1340,51.34,48.67,54.01,Wilson
+Default,sfdp,all,1340,1340,52.46,49.79,55.13,Wilson
+Readable,all available,all,4020,1340,49.48,47.26,51.57,graph bootstrap
+Readable,all available,directed,2010,670,39.65,36.77,42.54,graph bootstrap
+Readable,all available,undirected,2010,670,59.3,56.27,62.29,graph bootstrap
+Readable,all available,directed stars,402,134,33.33,27.61,39.05,graph bootstrap
+Readable,all available,directed ER,402,134,47.76,41.04,54.48,graph bootstrap
+Readable,all available,held-out graphs,3120,1040,49.58,47.15,52.05,graph bootstrap
+Readable,fdp,all,1340,1340,44.18,41.54,46.85,Wilson
+Readable,neato,all,1340,1340,49.4,46.73,52.08,Wilson
+Readable,sfdp,all,1340,1340,54.85,52.18,57.5,Wilson
+No-Edge-Labels,all available,all,4020,1340,58.66,56.49,60.72,graph bootstrap
+No-Edge-Labels,all available,directed,2010,670,58.01,55.07,60.9,graph bootstrap
+No-Edge-Labels,all available,undirected,2010,670,59.3,56.22,62.34,graph bootstrap
+No-Edge-Labels,all available,directed stars,402,134,91.79,88.56,94.78,graph bootstrap
+No-Edge-Labels,all available,directed ER,402,134,52.24,45.77,58.71,graph bootstrap
+No-Edge-Labels,all available,held-out graphs,3120,1040,58.3,55.87,60.67,graph bootstrap
+No-Edge-Labels,fdp,all,1340,1340,58.88,56.22,61.49,Wilson
+No-Edge-Labels,neato,all,1340,1340,59.85,57.2,62.44,Wilson
+No-Edge-Labels,sfdp,all,1340,1340,57.24,54.57,59.86,Wilson
+Letters,all available,all,4020,1340,46.34,44.28,48.36,graph bootstrap
+Letters,all available,directed,2010,670,40.35,37.56,43.13,graph bootstrap
+Letters,all available,undirected,2010,670,52.34,49.4,55.22,graph bootstrap
+Letters,all available,directed stars,402,134,41.29,35.82,47.01,graph bootstrap
+Letters,all available,directed ER,402,134,45.27,38.81,51.99,graph bootstrap
+Letters,all available,held-out graphs,3120,1040,45.99,43.69,48.3,graph bootstrap
+Letters,fdp,all,1340,1340,41.12,38.51,43.78,Wilson
+Letters,neato,all,1340,1340,45.52,42.87,48.2,Wilson
+Letters,sfdp,all,1340,1340,52.39,49.71,55.05,Wilson
+Letters-No-Edge-Labels,all available,all,4020,1340,50.4,48.36,52.44,graph bootstrap
+Letters-No-Edge-Labels,all available,directed,2010,670,48.31,45.57,51.09,graph bootstrap
+Letters-No-Edge-Labels,all available,undirected,2010,670,52.49,49.5,55.37,graph bootstrap
+Letters-No-Edge-Labels,all available,directed stars,402,134,66.92,61.19,72.39,graph bootstrap
+Letters-No-Edge-Labels,all available,directed ER,402,134,44.53,38.06,51.0,graph bootstrap
+Letters-No-Edge-Labels,all available,held-out graphs,3120,1040,50.0,47.69,52.34,graph bootstrap
+Letters-No-Edge-Labels,fdp,all,1340,1340,44.33,41.69,47.0,Wilson
+Letters-No-Edge-Labels,neato,all,1340,1340,50.3,47.62,52.97,Wilson
+Letters-No-Edge-Labels,sfdp,all,1340,1340,56.57,53.9,59.2,Wilson
+Same-Edge-Label,all available,all,4020,1340,57.79,55.7,59.88,graph bootstrap
+Same-Edge-Label,all available,directed,2010,670,53.53,50.6,56.47,graph bootstrap
+Same-Edge-Label,all available,undirected,2010,670,62.04,59.15,64.88,graph bootstrap
+Same-Edge-Label,all available,directed stars,402,134,88.56,85.32,91.54,graph bootstrap
+Same-Edge-Label,all available,directed ER,402,134,51.49,45.02,57.96,graph bootstrap
+Same-Edge-Label,all available,held-out graphs,3120,1040,57.21,54.81,59.55,graph bootstrap
+Same-Edge-Label,fdp,all,1340,1340,51.79,49.11,54.46,Wilson
+Same-Edge-Label,neato,all,1340,1340,58.66,56.0,61.26,Wilson
+Same-Edge-Label,sfdp,all,1340,1340,62.91,60.29,65.46,Wilson
+Numbered-Edges,all available,all,4020,1340,90.77,89.73,91.77,graph bootstrap
+Numbered-Edges,all available,directed,2010,670,92.19,90.85,93.48,graph bootstrap
+Numbered-Edges,all available,undirected,2010,670,89.35,87.76,90.85,graph bootstrap
+Numbered-Edges,all available,directed stars,402,134,89.8,86.57,93.03,graph bootstrap
+Numbered-Edges,all available,directed ER,402,134,90.8,87.81,93.53,graph bootstrap
+Numbered-Edges,all available,held-out graphs,3120,1040,90.83,89.65,91.99,graph bootstrap
+Numbered-Edges,fdp,all,1340,1340,89.85,88.12,91.36,Wilson
+Numbered-Edges,neato,all,1340,1340,91.04,89.4,92.46,Wilson
+Numbered-Edges,sfdp,all,1340,1340,91.42,89.8,92.8,Wilson
+No-Arrows,all available,all,2010,670,58.46,55.52,61.39,graph bootstrap
+No-Arrows,all available,directed,2010,670,58.46,55.52,61.39,graph bootstrap
+No-Arrows,all available,directed stars,402,134,92.29,88.81,95.27,graph bootstrap
+No-Arrows,all available,directed ER,402,134,50.5,44.03,56.97,graph bootstrap
+No-Arrows,all available,held-out graphs,1560,520,57.37,53.97,60.71,graph bootstrap
+No-Arrows,fdp,all,670,670,55.37,51.59,59.1,Wilson
+No-Arrows,neato,all,670,670,59.55,55.79,63.2,Wilson
+No-Arrows,sfdp,all,670,670,60.45,56.7,64.08,Wilson
+Big-Arrows,all available,all,2010,670,42.19,39.25,45.12,graph bootstrap
+Big-Arrows,all available,directed,2010,670,42.19,39.25,45.12,graph bootstrap
+Big-Arrows,all available,directed stars,402,134,35.82,30.6,41.29,graph bootstrap
+Big-Arrows,all available,directed ER,402,134,49.75,42.79,56.72,graph bootstrap
+Big-Arrows,all available,held-out graphs,1560,520,41.47,38.14,44.81,graph bootstrap
+Big-Arrows,fdp,all,670,670,39.55,35.92,43.3,Wilson
+Big-Arrows,neato,all,670,670,42.99,39.29,46.76,Wilson
+Big-Arrows,sfdp,all,670,670,44.03,40.32,47.81,Wilson
+Hub-Last,all available,all,804,268,82.21,78.48,85.7,graph bootstrap
+Hub-Last,all available,directed,402,134,65.67,59.7,71.64,graph bootstrap
+Hub-Last,all available,undirected,402,134,98.76,97.26,99.75,graph bootstrap
+Hub-Last,all available,directed stars,402,134,65.67,59.7,71.64,graph bootstrap
+Hub-Last,all available,held-out graphs,624,208,81.09,76.76,85.26,graph bootstrap
+Hub-Last,fdp,all,268,268,72.76,67.14,77.74,Wilson
+Hub-Last,neato,all,268,268,87.69,83.21,91.1,Wilson
+Hub-Last,sfdp,all,268,268,86.19,81.55,89.82,Wilson
+Isolated,all available,all,804,268,78.48,74.88,81.97,graph bootstrap
+Isolated,all available,directed,402,134,67.41,61.94,72.64,graph bootstrap
+Isolated,all available,undirected,402,134,89.55,85.57,93.03,graph bootstrap
+Isolated,all available,directed stars,402,134,67.41,61.94,72.64,graph bootstrap
+Isolated,all available,held-out graphs,624,208,77.88,73.72,81.89,graph bootstrap
+Isolated,fdp,all,268,268,76.12,70.67,80.83,Wilson
+Isolated,neato,all,268,268,83.96,79.09,87.86,Wilson
+Isolated,sfdp,all,268,268,75.37,69.88,80.15,Wilson
+"No-Edge-Labels, edge list",all available,all,300,300,74.33,69.1,78.95,Wilson
+"No-Edge-Labels, edge list",all available,directed,150,150,72.0,64.33,78.57,Wilson
+"No-Edge-Labels, edge list",all available,undirected,150,150,76.67,69.28,82.72,Wilson
+"No-Edge-Labels, edge list",all available,directed stars,30,30,86.67,70.32,94.69,Wilson
+"No-Edge-Labels, edge list",all available,directed ER,30,30,80.0,62.69,90.49,Wilson
+"No-Edge-Labels, reasoning",all available,all,300,300,82.67,77.98,86.53,Wilson
+"No-Edge-Labels, reasoning",all available,directed,150,150,80.67,73.61,86.19,Wilson
+"No-Edge-Labels, reasoning",all available,undirected,150,150,84.67,78.04,89.56,Wilson
+"No-Edge-Labels, reasoning",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"No-Edge-Labels, reasoning",all available,directed ER,30,30,73.33,55.55,85.82,Wilson
+"No-Edge-Labels, edge list + reasoning",all available,all,300,300,87.0,82.72,90.34,Wilson
+"No-Edge-Labels, edge list + reasoning",all available,directed,150,150,82.67,75.81,87.89,Wilson
+"No-Edge-Labels, edge list + reasoning",all available,undirected,150,150,91.33,85.74,94.87,Wilson
+"No-Edge-Labels, edge list + reasoning",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"No-Edge-Labels, edge list + reasoning",all available,directed ER,30,30,76.67,59.07,88.21,Wilson
+"Readable directed, edge list",all available,all,150,150,70.0,62.24,76.76,Wilson
+"Readable directed, edge list",all available,directed,150,150,70.0,62.24,76.76,Wilson
+"Readable directed, edge list",all available,directed stars,30,30,83.33,66.44,92.66,Wilson
+"Readable directed, edge list",all available,directed ER,30,30,70.0,52.12,83.34,Wilson
+"Readable directed, reasoning",all available,all,150,150,84.0,77.3,89.01,Wilson
+"Readable directed, reasoning",all available,directed,150,150,84.0,77.3,89.01,Wilson
+"Readable directed, reasoning",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"Readable directed, reasoning",all available,directed ER,30,30,83.33,66.44,92.66,Wilson
+"Readable directed stars, edge list",all available,all,402,134,94.28,91.79,96.52,graph bootstrap
+"Readable directed stars, edge list",all available,directed,402,134,94.28,91.79,96.52,graph bootstrap
+"Readable directed stars, edge list",all available,directed stars,402,134,94.28,91.79,96.52,graph bootstrap
+"Readable directed stars, edge list",all available,held-out graphs,312,104,94.55,91.67,97.12,graph bootstrap
+"Readable directed stars, edge list",fdp,all,134,134,94.78,89.61,97.45,Wilson
+"Readable directed stars, edge list",neato,all,134,134,97.01,92.58,98.83,Wilson
+"Readable directed stars, edge list",sfdp,all,134,134,91.04,85.0,94.8,Wilson
+"No-Edge-Labels, numbered single pass (Subset-300)",all available,all,300,300,78.33,73.33,82.62,Wilson
+"No-Edge-Labels, numbered single pass (Subset-300)",all available,directed,150,150,74.0,66.44,80.36,Wilson
+"No-Edge-Labels, numbered single pass (Subset-300)",all available,undirected,150,150,82.67,75.81,87.89,Wilson
+"No-Edge-Labels, numbered single pass (Subset-300)",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"No-Edge-Labels, numbered single pass (Subset-300)",all available,directed ER,30,30,73.33,55.55,85.82,Wilson
+"Readable, label-anchored list (Subset-300)",all available,all,300,300,84.67,80.15,88.3,Wilson
+"Readable, label-anchored list (Subset-300)",all available,directed,150,150,85.33,78.79,90.11,Wilson
+"Readable, label-anchored list (Subset-300)",all available,undirected,150,150,84.0,77.3,89.01,Wilson
+"Readable, label-anchored list (Subset-300)",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"Readable, label-anchored list (Subset-300)",all available,directed ER,30,30,93.33,78.68,98.15,Wilson
+"No-Edge-Labels, numbered single pass",all available,all,4020,1340,78.96,77.19,80.62,graph bootstrap
+"No-Edge-Labels, numbered single pass",all available,directed,2010,670,75.82,73.28,78.31,graph bootstrap
+"No-Edge-Labels, numbered single pass",all available,undirected,2010,670,82.09,79.75,84.38,graph bootstrap
+"No-Edge-Labels, numbered single pass",all available,directed stars,402,134,99.75,99.25,100.0,graph bootstrap
+"No-Edge-Labels, numbered single pass",all available,directed ER,402,134,74.13,68.16,79.85,graph bootstrap
+"No-Edge-Labels, numbered single pass",all available,held-out graphs,3120,1040,78.59,76.6,80.54,graph bootstrap
+"No-Edge-Labels, numbered single pass",fdp,all,1340,1340,79.1,76.85,81.2,Wilson
+"No-Edge-Labels, numbered single pass",neato,all,1340,1340,79.55,77.31,81.63,Wilson
+"No-Edge-Labels, numbered single pass",sfdp,all,1340,1340,78.21,75.92,80.34,Wilson
+"Readable, label-anchored list",all available,all,4020,1340,78.96,77.19,80.7,graph bootstrap
+"Readable, label-anchored list",all available,directed,2010,670,79.15,76.77,81.49,graph bootstrap
+"Readable, label-anchored list",all available,undirected,2010,670,78.76,76.27,81.24,graph bootstrap
+"Readable, label-anchored list",all available,directed stars,402,134,98.76,97.75,99.75,graph bootstrap
+"Readable, label-anchored list",all available,directed ER,402,134,71.14,64.68,77.36,graph bootstrap
+"Readable, label-anchored list",all available,held-out graphs,3120,1040,77.69,75.64,79.71,graph bootstrap
+"Readable, label-anchored list",fdp,all,1340,1340,76.34,73.99,78.54,Wilson
+"Readable, label-anchored list",neato,all,1340,1340,80.75,78.55,82.77,Wilson
+"Readable, label-anchored list",sfdp,all,1340,1340,79.78,77.54,81.84,Wilson
+"Readable stars, topology prompt",all available,all,804,268,99.63,99.0,100.0,graph bootstrap
+"Readable stars, topology prompt",all available,directed,402,134,99.5,98.51,100.0,graph bootstrap
+"Readable stars, topology prompt",all available,undirected,402,134,99.75,99.25,100.0,graph bootstrap
+"Readable stars, topology prompt",all available,directed stars,402,134,99.5,98.51,100.0,graph bootstrap
+"Readable stars, topology prompt",all available,held-out graphs,624,208,99.68,99.04,100.0,graph bootstrap
+"Readable stars, topology prompt",fdp,all,268,268,100.0,98.59,100.0,Wilson
+"Readable stars, topology prompt",neato,all,268,268,99.63,97.92,99.93,Wilson
+"Readable stars, topology prompt",sfdp,all,268,268,99.25,97.32,99.8,Wilson
+"Official-300, plain question",all available,all,300,300,51.67,46.03,57.26,Wilson
+"Official-300, plain question",all available,directed,150,150,49.33,41.45,57.25,Wilson
+"Official-300, plain question",all available,undirected,150,150,54.0,46.02,61.78,Wilson
+"Official-300, plain question",all available,directed stars,30,30,46.67,30.23,63.86,Wilson
+"Official-300, plain question",all available,directed ER,30,30,63.33,45.51,78.13,Wilson
+"Official-300, numbered single pass",all available,all,300,300,74.67,69.45,79.26,Wilson
+"Official-300, numbered single pass",all available,directed,150,150,73.33,65.74,79.76,Wilson
+"Official-300, numbered single pass",all available,undirected,150,150,76.0,68.57,82.13,Wilson
+"Official-300, numbered single pass",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"Official-300, numbered single pass",all available,directed ER,30,30,73.33,55.55,85.82,Wilson
+"Official-300, label-anchored list",all available,all,300,300,75.67,70.51,80.18,Wilson
+"Official-300, label-anchored list",all available,directed,150,150,76.0,68.57,82.13,Wilson
+"Official-300, label-anchored list",all available,undirected,150,150,75.33,67.86,81.54,Wilson
+"Official-300, label-anchored list",all available,directed stars,30,30,100.0,88.65,100.0,Wilson
+"Official-300, label-anchored list",all available,directed ER,30,30,83.33,66.44,92.66,Wilson
+"Official-300, official VGCure prompt",all available,all,300,300,53.67,48.01,59.23,Wilson
+"Official-300, official VGCure prompt",all available,directed,150,150,52.0,44.06,59.84,Wilson
+"Official-300, official VGCure prompt",all available,undirected,150,150,55.33,47.34,63.06,Wilson
+"Official-300, official VGCure prompt",all available,directed stars,30,30,63.33,45.51,78.13,Wilson
+"Official-300, official VGCure prompt",all available,directed ER,30,30,53.33,36.14,69.77,Wilson

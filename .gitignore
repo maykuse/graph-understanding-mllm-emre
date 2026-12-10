@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# Secrets
+.env
+
+# Images are not included: they are redrawn from the saved graphs and layouts
+data/generated/*/images/
+data/setup_check.png
+
+# Official VGCure test set (download it from the VGCure repository)
+data/vgcure_images/
+data/understanding tasks/
+
+# IDE
+.idea/
+.vscode/

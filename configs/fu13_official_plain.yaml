@@ -1,0 +1,29 @@
+# Transfer to VGCure images (Section 5.7): Official-300 (30 official images per synthetic type
+# and direction, scripts/make_official_subset.py), plain question, reasoning off.
+
+dataset_dir: data/generated/vgcure_official_subset
+output_dir: results/followup/fu13_official_plain
+
+subset:
+  graphs_per_group: 30
+  conditions: [official]
+  layouts: [official]
+  tasks: [edge_number_query]
+
+prompt: question_only
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

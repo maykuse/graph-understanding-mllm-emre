@@ -1,0 +1,32 @@
+# Follow-up 8: where does the invented directed-star edge come from?
+# Edge-list prompt (thinking off) on the B images (R1..Rm edge labels, normal arrowheads) of the directed
+# graphs in the 300-graph subset. Reference: B with the plain question. The listed edges show which edge is invented.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu8_edge_list_directed_B
+
+subset:
+  graphs_per_group: 30
+  conditions: [B]
+  layouts: [sfdp]
+  tasks: [edge_number_query]
+  directions: [directed]
+
+prompt: edge_list
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 2048     # the list can be long
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

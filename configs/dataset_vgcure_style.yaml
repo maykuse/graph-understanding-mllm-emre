@@ -1,0 +1,22 @@
+# Graph generation (Section 4.4): 1,340 graphs following the VGCure generation rules.
+# 5 graph types (BA, ER, SBM, SFN, star) x 2 directions x 134 graphs. Every graph is later
+# drawn in three layouts (fdp, neato, sfdp), so each condition has 4,020 images.
+# Only graphs.jsonl from this dataset is used in the thesis: all conditions below redraw these
+# graphs. (The script also draws first test images in the Graphviz default style; they are not used.)
+# Style: Graphviz defaults (ellipse nodes, Times font, thin black lines), node names E1..En,
+# edge labels R1..R10, 300 dpi, white background. overlap=false keeps nodes from overlapping.
+
+output_dir: data/generated/vgcure_style
+seed: 2026
+
+families: [ba, er, sbm, sfn, star]
+directions: [directed, undirected]
+graphs_per_group: 134
+
+layouts: [neato, fdp, sfdp]
+
+style:
+  edge_labels: true
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {}   # Graphviz defaults
+  edge: {}   # Graphviz defaults

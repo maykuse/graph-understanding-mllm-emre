@@ -1,0 +1,27 @@
+# Dataset 6: full-sample versions of the edge-label text conditions F, G and H.
+#
+# Same as Dataset 3 (label study), but for ALL 1,340 graphs and all three layouts, drawn at
+# the readable positions of Dataset 2 (condition B):
+#   F  constant "R" on every edge        1,340 graphs x 3 layouts = 4,020 images
+#   G  numbers 1..m (shuffled)           1,340 graphs x 3 layouts = 4,020 images
+#   H  random distinct numbers 1..99     1,340 graphs x 3 layouts = 4,020 images
+# Label draws are seeded per graph and condition, so the sfdp images of the first 30 graphs
+# per group are identical to the subset images, and their answers can be reused
+# (scripts/reuse_subset_answers.py). References: B (R1..R10) and C (no edge labels).
+
+output_dir: data/generated/label_full_fgh
+graphs_path: data/generated/vgcure_style/graphs.jsonl
+layouts_path: data/generated/readability/layouts.jsonl
+seed: 2026
+graphs_per_group: null
+layouts: [neato, fdp, sfdp]
+
+style:   # identical to Datasets 2-5
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {fixedsize: "true", width: "0.75", height: "0.5"}
+  edge: {}
+
+conditions:
+  F: {edge_labels: true, edge_label_text: constant}
+  G: {edge_labels: true, edge_label_text: sequential_numbers}
+  H: {edge_labels: true, edge_label_text: random_numbers}

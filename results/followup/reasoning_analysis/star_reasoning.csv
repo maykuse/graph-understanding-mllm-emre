@@ -1,0 +1,6 @@
+run,direction,names_star,central_node,leaves,n_minus_1,counts_edge_labels,leaf_by_leaf,group_count,correct,n
+think_B_directed,directed,3.3,93.3,70.0,0.0,6.7,96.7,3.3,100.0,30
+think_C,directed,23.3,100.0,96.7,0.0,0.0,93.3,6.7,100.0,30
+think_C,undirected,100.0,100.0,100.0,0.0,0.0,0.0,76.7,100.0,30
+think_edgelist_C,directed,3.3,100.0,86.7,0.0,0.0,100.0,0.0,100.0,30
+think_edgelist_C,undirected,100.0,100.0,100.0,0.0,0.0,96.7,3.3,100.0,30

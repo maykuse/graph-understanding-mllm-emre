@@ -1,0 +1,31 @@
+# Follow-up 9: structure + reasoning. Edge-list prompt WITH thinking on the C images
+# of the 300-graph subset. References: fu3 edge list (74%) and fu5 thinking (83%).
+# The answer ends with "Answer: <number>"; only that number is scored.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu9_thinking_edge_list
+
+subset:
+  graphs_per_group: 30
+  conditions: [C]
+  layouts: [sfdp]
+  tasks: [edge_number_query]
+
+prompt: edge_list
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 8192     # reasoning trace + list
+  seed: 42
+  disable_thinking: false
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 600

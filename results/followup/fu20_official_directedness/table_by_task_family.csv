@@ -1,0 +1,11 @@
+task_short,family,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+DC,ba,800.0,100.0,,,,,,,,100.0
+DC,dblp,400.0,100.0,,,,,,,,100.0
+DC,dbpedia,400.0,100.0,,,,,,,,100.0
+DC,er,800.0,100.0,,,,,,,,100.0
+DC,openflights,200.0,100.0,,,,,,,,100.0
+DC,pubchemqc,800.0,100.0,,,,,,,,100.0
+DC,sbm,800.0,100.0,,,,,,,,100.0
+DC,sfn,800.0,100.0,,,,,,,,100.0
+DC,social_network,600.0,100.0,,,,,,,,100.0
+DC,star,800.0,100.0,,,,,,,,100.0

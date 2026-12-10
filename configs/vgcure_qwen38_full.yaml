@@ -1,0 +1,29 @@
+# VGCure benchmark (Section 5.1): the official understanding test set (6,400 images) with the
+# official VGCure prompt. QA tasks NNu, EN, DQ, NQ. DC is asked separately (fu20_official_directedness).
+
+output_dir: results/vgcure_qwen38_full
+
+data:
+  tasks_dir: data/understanding tasks
+  images_dir: data/vgcure_images
+  num_graphs: null
+  sample_seed: 42
+
+qa_tasks: [node_number_query, edge_number_query, degree_query, neighbor_query]
+fc_tasks: []   # no fact-checking questions in the thesis
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

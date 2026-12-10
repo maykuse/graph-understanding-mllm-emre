@@ -1,0 +1,37 @@
+# Drawing conditions (Section 4.5): the same 1,340 graphs drawn under five conditions,
+# 3 layouts each (4,020 images per condition).
+#   A  Default                  Graphviz layout   E1..En    edge labels R1..R10
+#   B  Readable                 readable layout   E1..En    edge labels R1..R10
+#   C  No-Edge-Labels           B's positions     E1..En    no edge labels
+#   D  Letters                  B's positions     letters   edge labels R1..R10
+#   E  Letters-No-Edge-Labels   B's positions     letters   no edge labels
+# Readable layout: the first layout seed without edges through nodes or overlapping edges.
+# Fixed in every image: ellipse nodes 0.75 x 0.5 in, Times 14, line width, arrowheads,
+# white background, 300 dpi. Only node positions (A vs B) and label text (B-E) change.
+# Why 300 dpi: at 200 dpi thin parts of the Times font (e.g. the top bar of "E") can
+# disappear depending on where a label lands on the pixel grid.
+
+output_dir: data/generated/readability
+graphs_path: data/generated/vgcure_style/graphs.jsonl   # the 1,340 generated graphs
+seed: 2026                                               # fixed seed for the questions
+
+layouts: [neato, fdp, sfdp]
+
+# Readable layout = first Graphviz seed (1, 2, 3, ...) whose drawing has no edge through
+# a node and no edges lying on top of each other. Crossings are NOT minimised, so graphs
+# keep their natural visual complexity; crossings are measured and stored per image.
+readable_layout:
+  max_seeds: 50     # give up after this many seeds and keep the one with fewest errors
+  sep: "+8"         # small extra space around nodes (points)
+
+style:
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {fixedsize: "true", width: "0.75", height: "0.5"}
+  edge: {}
+
+conditions:
+  A: {layout: vgcure,   node_labels: sequential, edge_labels: true}
+  B: {layout: readable, node_labels: sequential, edge_labels: true}
+  C: {layout: readable, node_labels: sequential, edge_labels: false}
+  D: {layout: readable, node_labels: letters,    edge_labels: true}
+  E: {layout: readable, node_labels: letters,    edge_labels: false}

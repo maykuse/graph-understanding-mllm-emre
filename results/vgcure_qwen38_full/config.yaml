@@ -1,0 +1,35 @@
+# VGCure replication: full understanding test set (6,400 graphs) on Qwen3.8 Flash.
+# Identical to vgcure_qwen38_pilot10.yaml except num_graphs, output_dir and fc_tasks.
+#
+# Run in two phases into the same folder (finished requests are skipped):
+#   Phase 1 (now): QA only            6,400 x 4  = 25,600 requests  -> paper Table 3
+#   Phase 2 (later): uncomment the full fc_tasks list below
+#                    and rerun        6,400 x 10 = 64,000 requests  -> paper Table 4
+
+output_dir: results/vgcure_qwen38_full
+
+data:
+  tasks_dir: data/understanding tasks
+  images_dir: data/vgcure_images
+  num_graphs: null
+  sample_seed: 42
+
+qa_tasks: [node_number_query, edge_number_query, degree_query, neighbor_query]
+fc_tasks: []   # phase 1
+# fc_tasks: [node_number_query, edge_number_query, directed_check, degree_query, neighbor_query]   # phase 2
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

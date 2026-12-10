@@ -1,0 +1,6 @@
+task_short,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+NNu,4020.0,99.05,0.01,0.01,0.92,0.02,,,,100.0
+EN,4020.0,49.6,0.73,0.01,28.93,21.47,,,,100.0
+DC,4020.0,99.93,,,,,,,,100.0
+DQ,4020.0,83.53,0.19,-0.08,4.73,11.74,,,,100.0
+NQ,4017.0,79.69,,,,,37.18,95.59,94.01,99.45

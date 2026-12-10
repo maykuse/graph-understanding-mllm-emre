@@ -1,0 +1,21 @@
+# Edge-label conditions (Section 4.5), drawn at the positions of Readable (B):
+#   F  Same-Edge-Label   constant label "R" on every edge     4,020 images
+#   G  Numbered-Edges    edge labels 1..m in random order     4,020 images
+# Label draws are seeded per graph and condition, so the images do not depend on which
+# other conditions are drawn.
+
+output_dir: data/generated/label_full_fgh
+graphs_path: data/generated/vgcure_style/graphs.jsonl
+layouts_path: data/generated/readability/layouts.jsonl
+seed: 2026
+graphs_per_group: null
+layouts: [neato, fdp, sfdp]
+
+style:   # identical to Datasets 2-5
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {fixedsize: "true", width: "0.75", height: "0.5"}
+  edge: {}
+
+conditions:
+  F: {edge_labels: true, edge_label_text: constant}
+  G: {edge_labels: true, edge_label_text: sequential_numbers}

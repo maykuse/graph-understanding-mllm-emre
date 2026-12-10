@@ -1,0 +1,32 @@
+# Edge list (Section 5.5): edge-list prompt on all 402 directed stars of Readable (B),
+# 134 graphs x 3 layouts. The 30 sfdp answers of fu8 are reused (identical images and prompt).
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu23_edge_list_directed_B_stars
+
+subset:
+  graphs_per_group: null
+  conditions: [B]
+  layouts: [neato, fdp, sfdp]
+  tasks: [edge_number_query]
+  directions: [directed]
+  families: [star]
+
+prompt: edge_list
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 2048     # the list can be long
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

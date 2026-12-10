@@ -1,0 +1,26 @@
+# Core libraries for the whole pipeline.
+# Tested with Python 3.14.
+
+# Graphs: generation, metrics, ground truth
+networkx==3.6.1
+
+# Rendering graphs to images (needs the Graphviz program itself, see README)
+graphviz==0.21
+pillow==12.2.0
+
+# Tables, evaluation, plots
+numpy==2.5.0
+pandas==3.0.3
+scipy==1.18.0
+matplotlib==3.11.0
+
+# Querying the model through an OpenAI-compatible API (TUM Morpheus)
+openai==2.44.0
+python-dotenv==1.2.2
+
+# Experiment configs and progress bars
+pyyaml==6.0.3
+tqdm==4.68.3
+
+# Makes `src/graph_mllm` importable from anywhere in the project
+-e .

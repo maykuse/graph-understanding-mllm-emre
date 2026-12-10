@@ -1,0 +1,2 @@
+task_short,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,4020.0,78.96,0.36,-0.04,8.13,12.84,,,,99.93

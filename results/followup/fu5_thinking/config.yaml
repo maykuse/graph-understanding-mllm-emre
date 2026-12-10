@@ -1,0 +1,30 @@
+# Follow-up 5: reasoning. Thinking switched ON for the C images of the 300-graph subset,
+# same question as the reference run C (only the thinking setting changes).
+# The trace is saved in the "reasoning" field of responses.jsonl.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu5_thinking
+
+subset:
+  graphs_per_group: 30
+  conditions: [C]
+  layouts: [sfdp]
+  tasks: [edge_number_query]
+
+prompt: question_only
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 8192     # room for the reasoning trace
+  seed: 42
+  disable_thinking: false
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 600

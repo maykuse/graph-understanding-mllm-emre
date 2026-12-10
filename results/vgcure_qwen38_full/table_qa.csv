@@ -1,0 +1,5 @@
+task_short,task,samples,accuracy,f1,hits_at_1,f1_fixed,parse_ok
+DQ,degree_query,6400.0,84.67,,,,99.94
+EN,edge_number_query,6400.0,59.88,,,,99.98
+NNu,node_number_query,6400.0,99.31,,,,100.0
+NQ,neighbor_query,6400.0,82.73,37.66,96.53,95.41,99.86

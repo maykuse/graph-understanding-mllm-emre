@@ -1,0 +1,31 @@
+# Follow-up 18: numbered single-pass prompt on all C images. Subset version: fu10.
+# Full sample: all 1,340 graphs x 3 layouts (or the graphs the condition applies to).
+# Subset answers on identical images are reused (scripts/reuse_subset_answers.py).
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu18_full_numbered_pass
+
+subset:
+  graphs_per_group: null
+  conditions: [C]
+  layouts: [neato, fdp, sfdp]
+  tasks: [edge_number_query]
+
+prompt: numbered_pass
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 2048
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

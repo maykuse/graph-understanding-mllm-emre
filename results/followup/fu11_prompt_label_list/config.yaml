@@ -1,0 +1,32 @@
+# Follow-up 11: prompt from the reasoning-trace analysis. "label_list" (find every edge label,
+# write its edge, numbered) on the B images (random R1-R10 labels) of the 300-graph subset.
+# References: B plain (52%); directed half: edge_list on B (fu8, 70%).
+# The answer ends with "Answer: <number>"; only that number is scored.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu11_prompt_label_list
+
+subset:
+  graphs_per_group: 30
+  conditions: [B]
+  layouts: [sfdp]
+  tasks: [edge_number_query]
+
+prompt: label_list
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 2048     # the list can be long (up to ~40 edges)
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

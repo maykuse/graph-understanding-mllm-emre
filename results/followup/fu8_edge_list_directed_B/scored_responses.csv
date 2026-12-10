@@ -1,0 +1,3009 @@
+query_id,image_id,condition,graph_id,family,direction,layout,layout_mode,node_labels,edge_labels,num_nodes,num_edges,edges_through_nodes,overlapping_edges,edge_crossings,closest_nodes_inch,image_path,width,height,task_short,format,task,target_node,question,expected,model,raw_response,reasoning,finish_reason,prompt_tokens,completion_tokens,latency_seconds,error,full_response,parsed,parse_ok,correct,nq_precision,nq_recall,hits_at_1,nq_precision_fixed,nq_recall_fixed,signed_error,abs_error,edge_range
+B_ba_directed_0000_sfdp_edge_number_query,B_ba_directed_0000_sfdp,B,ba_directed_0000,ba,directed,sfdp,readable,sequential,True,8,12,0,0,0,1.72,data\generated\readability\images\B\ba_directed\B_ba_directed_0000_sfdp.png,3549,1608,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,5629,106,53.96,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E4)
+(E5, E1)
+(E4, E7)
+(E4, E1)
+(E7, E6)
+(E6, E4)
+(E6, E3)
+(E3, E4)
+(E8, E4)
+(E8, E3)
+(E3, E1)
+(E1, E2)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0007_sfdp_edge_number_query,B_ba_directed_0007_sfdp,B,ba_directed_0007,ba,directed,sfdp,readable,sequential,True,8,15,0,0,5,1.53,data\generated\readability\images\B\ba_directed\B_ba_directed_0007_sfdp.png,3117,1667,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,16,,stop,5123,134,67.02,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E4)
+(E1, E5)
+(E1, E6)
+(E1, E2)
+(E4, E5)
+(E5, E6)
+(E5, E8)
+(E5, E3)
+(E6, E8)
+(E6, E7)
+(E3, E1)
+(E3, E5)
+(E3, E6)
+(E3, E7)
+(E8, E3)
+(E7, E5)
+
+Answer: 16",16,True,False,,,,,,1.0,1.0,10-20
+B_ba_directed_0002_sfdp_edge_number_query,B_ba_directed_0002_sfdp,B,ba_directed_0002,ba,directed,sfdp,readable,sequential,True,9,18,0,0,5,1.37,data\generated\readability\images\B\ba_directed\B_ba_directed_0002_sfdp.png,3454,1780,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,6127,141,67.29,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E1, E6)
+(E1, E3)
+(E1, E7)
+(E1, E5)
+(E1, E4)
+(E4, E5)
+(E6, E9)
+(E6, E8)
+(E3, E6)
+(E3, E7)
+(E3, E5)
+(E3, E9)
+(E7, E5)
+(E7, E8)
+(E8, E9)
+(E8, E5)
+
+Answer: 17",17,True,False,,,,,,-1.0,1.0,10-20
+B_ba_directed_0006_sfdp_edge_number_query,B_ba_directed_0006_sfdp,B,ba_directed_0006,ba,directed,sfdp,readable,sequential,True,12,20,0,0,3,1.67,data\generated\readability\images\B\ba_directed\B_ba_directed_0006_sfdp.png,3345,2766,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",20,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,9109,174,80.1,,"Based on the provided graph image, here is the list of edges:
+
+(E11, E4)
+(E11, E6)
+(E4, E5)
+(E4, E8)
+(E4, E2)
+(E4, E1)
+(E5, E1)
+(E6, E5)
+(E6, E2)
+(E8, E9)
+(E8, E7)
+(E2, E7)
+(E2, E1)
+(E9, E7)
+(E7, E1)
+(E1, E12)
+(E1, E10)
+(E1, E5)
+(E12, E6)
+(E10, E6)
+(E3, E1)
+
+Answer: 21",21,True,False,,,,,,1.0,1.0,10-20
+B_ba_directed_0004_sfdp_edge_number_query,B_ba_directed_0004_sfdp,B,ba_directed_0004,ba,directed,sfdp,readable,sequential,True,10,21,0,0,7,1.4100000000000001,data\generated\readability\images\B\ba_directed\B_ba_directed_0004_sfdp.png,2835,1997,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",21,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,5597,179,84.04,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E3)
+(E5, E2)
+(E5, E7)
+(E1, E5)
+(E1, E2)
+(E1, E6)
+(E1, E8)
+(E6, E2)
+(E6, E5)
+(E6, E8)
+(E8, E2)
+(E8, E1)
+(E8, E9)
+(E10, E6)
+(E10, E8)
+(E9, E10)
+(E9, E2)
+(E4, E1)
+(E4, E9)
+(E7, E1)
+(E7, E4)
+(E3, E1)
+
+Answer: 22",22,True,False,,,,,,1.0,1.0,>20
+B_ba_directed_0001_sfdp_edge_number_query,B_ba_directed_0001_sfdp,B,ba_directed_0001,ba,directed,sfdp,readable,sequential,True,13,22,0,0,3,1.46,data\generated\readability\images\B\ba_directed\B_ba_directed_0001_sfdp.png,3277,2080,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,6709,194,90.88,,"Based on the provided graph, here are the edges listed one per line in the form (start node, end node):
+
+(E6, E11)
+(E10, E11)
+(E6, E9)
+(E9, E13)
+(E13, E3)
+(E6, E7)
+(E1, E6)
+(E3, E6)
+(E10, E7)
+(E1, E3)
+(E5, E9)
+(E12, E9)
+(E10, E4)
+(E4, E7)
+(E4, E3)
+(E1, E2)
+(E5, E1)
+(E2, E4)
+(E2, E5)
+(E2, E12)
+(E8, E4)
+(E8, E3)
+
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_ba_directed_0003_sfdp_edge_number_query,B_ba_directed_0003_sfdp,B,ba_directed_0003,ba,directed,sfdp,readable,sequential,True,14,33,2,0,25,1.1,data\generated\readability\images\B\ba_directed\B_ba_directed_0003_sfdp.png,3013,2030,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",33,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,32,,stop,6001,261,110.37,,"Based on the provided graph, here is the list of edges:
+
+(E14, E9)
+(E14, E5)
+(E14, E3)
+(E9, E7)
+(E9, E3)
+(E7, E6)
+(E8, E7)
+(E8, E6)
+(E8, E11)
+(E6, E3)
+(E13, E6)
+(E13, E11)
+(E13, E2)
+(E5, E7)
+(E5, E6)
+(E5, E3)
+(E5, E12)
+(E3, E7)
+(E3, E1)
+(E3, E12)
+(E3, E10)
+(E1, E6)
+(E1, E8)
+(E1, E13)
+(E1, E11)
+(E4, E5)
+(E4, E12)
+(E4, E1)
+(E10, E1)
+(E2, E1)
+(E2, E10)
+(E2, E11)
+
+Answer: 32",32,True,False,,,,,,-1.0,1.0,>20
+B_ba_directed_0011_sfdp_edge_number_query,B_ba_directed_0011_sfdp,B,ba_directed_0011,ba,directed,sfdp,readable,sequential,True,9,14,0,0,2,1.73,data\generated\readability\images\B\ba_directed\B_ba_directed_0011_sfdp.png,2985,2200,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,6496,120,37.85,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E6)
+(E6, E1)
+(E4, E6)
+(E4, E1)
+(E4, E2)
+(E4, E9)
+(E5, E4)
+(E5, E9)
+(E1, E7)
+(E1, E8)
+(E1, E5)
+(E2, E1)
+(E3, E1)
+(E8, E6)
+
+Answer: 14",14,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0009_sfdp_edge_number_query,B_ba_directed_0009_sfdp,B,ba_directed_0009,ba,directed,sfdp,readable,sequential,True,11,18,0,0,7,1.74,data\generated\readability\images\B\ba_directed\B_ba_directed_0009_sfdp.png,3202,2323,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,20,,stop,7379,167,51.34,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E1)
+(E9, E1)
+(E9, E2)
+(E11, E2)
+(E7, E2)
+(E2, E1)
+(E2, E4)
+(E2, E7)
+(E2, E11)
+(E1, E4)
+(E1, E6)
+(E10, E1)
+(E10, E4)
+(E4, E1)
+(E4, E5)
+(E4, E11)
+(E5, E1)
+(E6, E2)
+(E6, E8)
+(E8, E2)
+
+Answer: 20",20,True,False,,,,,,2.0,2.0,10-20
+B_ba_directed_0005_sfdp_edge_number_query,B_ba_directed_0005_sfdp,B,ba_directed_0005,ba,directed,sfdp,readable,sequential,True,15,36,5,1,29,1.1400000000000001,data\generated\readability\images\B\ba_directed\B_ba_directed_0005_sfdp.png,3203,2432,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",36,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,41,,stop,7679,323,123.99,,"Based on the provided graph, here is the list of edges:
+
+(E9, E7)
+(E5, E9)
+(E5, E4)
+(E5, E6)
+(E5, E1)
+(E5, E2)
+(E7, E12)
+(E7, E2)
+(E7, E1)
+(E7, E10)
+(E2, E12)
+(E2, E1)
+(E2, E10)
+(E2, E5)
+(E1, E9)
+(E1, E5)
+(E1, E6)
+(E1, E8)
+(E1, E3)
+(E1, E10)
+(E4, E6)
+(E4, E11)
+(E6, E1)
+(E6, E3)
+(E12, E10)
+(E10, E1)
+(E10, E6)
+(E10, E15)
+(E10, E3)
+(E11, E6)
+(E11, E8)
+(E8, E3)
+(E8, E10)
+(E3, E14)
+(E3, E15)
+(E3, E1)
+(E14, E12)
+(E14, E2)
+(E13, E3)
+(E13, E4)
+
+Answer: 41",41,True,False,,,,,,5.0,5.0,>20
+B_ba_directed_0010_sfdp_edge_number_query,B_ba_directed_0010_sfdp,B,ba_directed_0010,ba,directed,sfdp,readable,sequential,True,13,22,0,0,4,1.37,data\generated\readability\images\B\ba_directed\B_ba_directed_0010_sfdp.png,3175,2283,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,7108,184,56.86,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E6)
+(E13, E2)
+(E4, E2)
+(E6, E8)
+(E6, E5)
+(E5, E4)
+(E5, E9)
+(E9, E1)
+(E8, E7)
+(E7, E5)
+(E7, E10)
+(E1, E4)
+(E1, E5)
+(E1, E7)
+(E1, E10)
+(E1, E3)
+(E11, E1)
+(E11, E7)
+(E12, E1)
+(E4, E12)
+(E13, E1)
+(E2, E1)
+
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_ba_directed_0008_sfdp_edge_number_query,B_ba_directed_0008_sfdp,B,ba_directed_0008,ba,directed,sfdp,readable,sequential,True,12,27,1,2,21,1.6600000000000001,data\generated\readability\images\B\ba_directed\B_ba_directed_0008_sfdp.png,3588,2495,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",27,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,30,,stop,8815,244,76.71,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E9)
+(E5, E7)
+(E5, E1)
+(E5, E8)
+(E8, E4)
+(E8, E5)
+(E7, E5)
+(E7, E4)
+(E4, E5)
+(E4, E1)
+(E4, E11)
+(E4, E6)
+(E12, E7)
+(E12, E11)
+(E1, E9)
+(E1, E3)
+(E1, E5)
+(E1, E10)
+(E1, E2)
+(E2, E1)
+(E2, E5)
+(E2, E12)
+(E2, E10)
+(E6, E1)
+(E6, E2)
+(E6, E11)
+(E6, E10)
+(E10, E6)
+(E11, E5)
+(E11, E6)
+
+Answer: 30",30,True,False,,,,,,3.0,3.0,>20
+B_ba_directed_0013_sfdp_edge_number_query,B_ba_directed_0013_sfdp,B,ba_directed_0013,ba,directed,sfdp,readable,sequential,True,14,33,3,3,22,1.24,data\generated\readability\images\B\ba_directed\B_ba_directed_0013_sfdp.png,2728,2187,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",33,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,28,,stop,5859,232,44.83,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E8)
+(E2, E7)
+(E8, E3)
+(E13, E1)
+(E13, E8)
+(E4, E1)
+(E12, E1)
+(E12, E5)
+(E11, E12)
+(E11, E5)
+(E11, E9)
+(E1, E7)
+(E1, E3)
+(E1, E6)
+(E1, E5)
+(E5, E3)
+(E5, E4)
+(E5, E9)
+(E3, E6)
+(E7, E3)
+(E7, E10)
+(E10, E3)
+(E6, E10)
+(E9, E6)
+(E9, E5)
+(E9, E14)
+(E14, E3)
+(E14, E5)
+
+Answer: 28",28,True,False,,,,,,-5.0,5.0,>20
+B_ba_directed_0016_sfdp_edge_number_query,B_ba_directed_0016_sfdp,B,ba_directed_0016,ba,directed,sfdp,readable,sequential,True,9,14,0,0,0,1.839999999999999,data\generated\readability\images\B\ba_directed\B_ba_directed_0016_sfdp.png,2977,2121,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,6217,120,23.26,,"Based on the provided graph, here are the edges listed one per line:
+
+(E6, E2)
+(E2, E5)
+(E2, E1)
+(E4, E6)
+(E4, E2)
+(E4, E9)
+(E4, E8)
+(E4, E1)
+(E7, E4)
+(E1, E7)
+(E1, E3)
+(E5, E1)
+(E9, E8)
+(E8, E1)
+
+Answer: 14",14,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0012_sfdp_edge_number_query,B_ba_directed_0012_sfdp,B,ba_directed_0012,ba,directed,sfdp,readable,sequential,True,14,33,0,0,21,1.25,data\generated\readability\images\B\ba_directed\B_ba_directed_0012_sfdp.png,3002,2610,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",33,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,32,,stop,7787,260,63.76,,"Based on the provided graph, here is the list of edges:
+
+(E9, E7)
+(E9, E1)
+(E7, E11)
+(E13, E7)
+(E13, E4)
+(E4, E7)
+(E4, E1)
+(E12, E7)
+(E12, E4)
+(E12, E1)
+(E12, E14)
+(E2, E1)
+(E5, E9)
+(E5, E11)
+(E5, E7)
+(E5, E1)
+(E5, E14)
+(E1, E5)
+(E1, E3)
+(E1, E8)
+(E14, E3)
+(E14, E8)
+(E8, E3)
+(E8, E1)
+(E3, E11)
+(E3, E1)
+(E3, E6)
+(E6, E5)
+(E6, E3)
+(E6, E10)
+(E10, E3)
+(E10, E8)
+
+Answer: 32",32,True,False,,,,,,-1.0,1.0,>20
+B_ba_directed_0014_sfdp_edge_number_query,B_ba_directed_0014_sfdp,B,ba_directed_0014,ba,directed,sfdp,readable,sequential,True,12,20,0,0,5,1.75,data\generated\readability\images\B\ba_directed\B_ba_directed_0014_sfdp.png,2628,2649,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",20,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,6885,176,49.17,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E6)
+(E1, E6)
+(E10, E1)
+(E7, E1)
+(E4, E1)
+(E3, E1)
+(E5, E1)
+(E1, E2)
+(E7, E2)
+(E1, E9)
+(E2, E8)
+(E9, E8)
+(E8, E5)
+(E10, E5)
+(E4, E5)
+(E1, E5)
+(E1, E11)
+(E11, E3)
+(E4, E3)
+(E1, E12)
+(E12, E11)
+
+Answer: 21",21,True,False,,,,,,1.0,1.0,10-20
+B_ba_directed_0018_sfdp_edge_number_query,B_ba_directed_0018_sfdp,B,ba_directed_0018,ba,directed,sfdp,readable,sequential,True,9,18,0,0,8,1.71,data\generated\readability\images\B\ba_directed\B_ba_directed_0018_sfdp.png,2764,1946,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,5325,141,38.51,,"Based on the provided graph, here are the edges listed one per line:
+
+(E6, E9)
+(E9, E5)
+(E9, E8)
+(E6, E7)
+(E6, E5)
+(E6, E3)
+(E5, E8)
+(E5, E2)
+(E1, E5)
+(E1, E8)
+(E1, E4)
+(E3, E5)
+(E3, E1)
+(E7, E2)
+(E7, E1)
+(E2, E1)
+(E8, E4)
+
+Answer: 17",17,True,False,,,,,,-1.0,1.0,10-20
+B_ba_directed_0015_sfdp_edge_number_query,B_ba_directed_0015_sfdp,B,ba_directed_0015,ba,directed,sfdp,readable,sequential,True,13,22,1,0,14,1.05,data\generated\readability\images\B\ba_directed\B_ba_directed_0015_sfdp.png,3176,1617,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,24,,stop,5128,199,48.15,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E2)
+(E11, E3)
+(E10, E3)
+(E10, E2)
+(E13, E3)
+(E9, E13)
+(E9, E2)
+(E9, E3)
+(E3, E2)
+(E3, E5)
+(E2, E7)
+(E2, E10)
+(E1, E2)
+(E1, E3)
+(E5, E1)
+(E5, E6)
+(E5, E4)
+(E4, E1)
+(E6, E1)
+(E8, E6)
+(E8, E4)
+(E12, E2)
+(E12, E6)
+(E7, E5)
+
+Answer: 24",24,True,False,,,,,,2.0,2.0,>20
+B_ba_directed_0021_sfdp_edge_number_query,B_ba_directed_0021_sfdp,B,ba_directed_0021,ba,directed,sfdp,readable,sequential,True,7,10,0,0,1,2.05,data\generated\readability\images\B\ba_directed\B_ba_directed_0021_sfdp.png,2339,1971,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,4605,93,37.46,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E2, E1)
+(E7, E1)
+(E7, E4)
+(E1, E5)
+(E4, E1)
+(E4, E5)
+(E4, E3)
+(E1, E3)
+(E6, E1)
+(E3, E6)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0019_sfdp_edge_number_query,B_ba_directed_0019_sfdp,B,ba_directed_0019,ba,directed,sfdp,readable,sequential,True,12,20,0,0,7,1.8900000000000001,data\generated\readability\images\B\ba_directed\B_ba_directed_0019_sfdp.png,3363,2275,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",20,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,20,,stop,7534,168,48.84,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E1, E7)
+(E1, E8)
+(E1, E5)
+(E1, E10)
+(E7, E5)
+(E8, E5)
+(E6, E5)
+(E6, E3)
+(E3, E5)
+(E3, E1)
+(E3, E12)
+(E4, E1)
+(E4, E3)
+(E4, E11)
+(E9, E5)
+(E9, E4)
+(E9, E12)
+(E10, E9)
+(E11, E5)
+
+Answer: 20",20,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0022_sfdp_edge_number_query,B_ba_directed_0022_sfdp,B,ba_directed_0022,ba,directed,sfdp,readable,sequential,True,8,12,0,0,0,2.26,data\generated\readability\images\B\ba_directed\B_ba_directed_0022_sfdp.png,3209,1864,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,5879,106,34.67,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E2)
+(E7, E5)
+(E7, E4)
+(E5, E4)
+(E2, E4)
+(E2, E1)
+(E1, E3)
+(E1, E4)
+(E1, E6)
+(E6, E4)
+(E8, E4)
+(E8, E6)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0023_sfdp_edge_number_query,B_ba_directed_0023_sfdp,B,ba_directed_0023,ba,directed,sfdp,readable,sequential,True,7,10,0,0,1,2.05,data\generated\readability\images\B\ba_directed\B_ba_directed_0023_sfdp.png,2335,1965,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,4532,92,30.26,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E2, E4)
+(E3, E1)
+(E1, E4)
+(E1, E7)
+(E1, E5)
+(E1, E6)
+(E7, E4)
+(E5, E4)
+(E5, E6)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0017_sfdp_edge_number_query,B_ba_directed_0017_sfdp,B,ba_directed_0017,ba,directed,sfdp,readable,sequential,True,12,27,1,0,16,1.51,data\generated\readability\images\B\ba_directed\B_ba_directed_0017_sfdp.png,3391,2080,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",27,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,29,,stop,6969,233,80.37,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E11)
+(E1, E12)
+(E1, E5)
+(E1, E7)
+(E3, E1)
+(E3, E12)
+(E3, E9)
+(E3, E4)
+(E4, E1)
+(E4, E3)
+(E4, E5)
+(E4, E7)
+(E4, E8)
+(E4, E10)
+(E5, E1)
+(E5, E3)
+(E5, E7)
+(E6, E1)
+(E6, E5)
+(E6, E4)
+(E7, E8)
+(E7, E10)
+(E8, E3)
+(E8, E9)
+(E9, E3)
+(E10, E3)
+(E11, E3)
+(E11, E4)
+
+Answer: 29",29,True,False,,,,,,2.0,2.0,>20
+B_ba_directed_0025_sfdp_edge_number_query,B_ba_directed_0025_sfdp,B,ba_directed_0025,ba,directed,sfdp,readable,sequential,True,8,12,0,0,1,2.18,data\generated\readability\images\B\ba_directed\B_ba_directed_0025_sfdp.png,3359,2062,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6799,106,45.85,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E1)
+(E1, E5)
+(E6, E5)
+(E6, E7)
+(E6, E4)
+(E7, E4)
+(E4, E1)
+(E4, E2)
+(E4, E8)
+(E2, E5)
+(E2, E1)
+(E8, E2)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0024_sfdp_edge_number_query,B_ba_directed_0024_sfdp,B,ba_directed_0024,ba,directed,sfdp,readable,sequential,True,9,18,0,0,9,1.57,data\generated\readability\images\B\ba_directed\B_ba_directed_0024_sfdp.png,3020,2098,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,6283,148,53.28,,"Based on the provided graph, here are the edges listed one per line:
+
+(E9, E8)
+(E9, E1)
+(E2, E5)
+(E2, E1)
+(E8, E5)
+(E8, E1)
+(E8, E7)
+(E5, E7)
+(E5, E3)
+(E1, E5)
+(E1, E7)
+(E4, E1)
+(E6, E9)
+(E6, E5)
+(E6, E1)
+(E6, E7)
+(E3, E6)
+(E3, E1)
+
+Answer: 18",18,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0029_sfdp_edge_number_query,B_ba_directed_0029_sfdp,B,ba_directed_0029,ba,directed,sfdp,readable,sequential,True,7,12,0,0,1,2.5,data\generated\readability\images\B\ba_directed\B_ba_directed_0029_sfdp.png,2256,1831,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,4069,106,32.64,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E1)
+(E1, E5)
+(E1, E4)
+(E1, E7)
+(E1, E6)
+(E5, E3)
+(E5, E2)
+(E4, E7)
+(E7, E2)
+(E2, E1)
+(E2, E6)
+(E6, E5)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_ba_directed_0026_sfdp_edge_number_query,B_ba_directed_0026_sfdp,B,ba_directed_0026,ba,directed,sfdp,readable,sequential,True,8,15,0,0,3,2.11,data\generated\readability\images\B\ba_directed\B_ba_directed_0026_sfdp.png,3147,1975,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,6155,120,44.43,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E7)
+(E2, E5)
+(E2, E1)
+(E6, E2)
+(E6, E5)
+(E1, E6)
+(E1, E5)
+(E1, E7)
+(E7, E8)
+(E5, E8)
+(E3, E5)
+(E3, E1)
+(E3, E8)
+(E4, E1)
+
+Answer: 14",14,True,False,,,,,,-1.0,1.0,10-20
+B_er_directed_0001_sfdp_edge_number_query,B_er_directed_0001_sfdp,B,er_directed_0001,er,directed,sfdp,readable,sequential,True,7,8,0,0,0,2.2800000000000002,data\generated\readability\images\B\er_directed\B_er_directed_0001_sfdp.png,3606,1130,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,4034,78,30.2,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E5)
+(E6, E5)
+(E2, E3)
+(E2, E4)
+(E7, E4)
+(E7, E2)
+(E7, E6)
+(E1, E6)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_er_directed_0003_sfdp_edge_number_query,B_er_directed_0003_sfdp,B,er_directed_0003,er,directed,sfdp,readable,sequential,True,7,7,0,0,0,1.78,data\generated\readability\images\B\er_directed\B_er_directed_0003_sfdp.png,2692,1673,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,4447,54,19.78,,"(E1, E7)
+(E3, E4)
+(E3, E7)
+(E4, E6)
+(E5, E3)
+(E6, E7)
+(E7, E5)
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_ba_directed_0028_sfdp_edge_number_query,B_ba_directed_0028_sfdp,B,ba_directed_0028,ba,directed,sfdp,readable,sequential,True,13,22,1,0,6,0.92,data\generated\readability\images\B\ba_directed\B_ba_directed_0028_sfdp.png,3173,2212,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,6910,185,61.93,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E7)
+(E7, E12)
+(E1, E5)
+(E4, E5)
+(E4, E7)
+(E11, E4)
+(E11, E2)
+(E4, E1)
+(E12, E1)
+(E1, E2)
+(E1, E6)
+(E2, E6)
+(E2, E4)
+(E8, E4)
+(E8, E9)
+(E8, E10)
+(E2, E9)
+(E6, E9)
+(E6, E13)
+(E13, E12)
+(E3, E1)
+(E10, E9)
+
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_er_directed_0000_sfdp_edge_number_query,B_er_directed_0000_sfdp,B,er_directed_0000,er,directed,sfdp,readable,sequential,True,11,22,0,0,5,1.32,data\generated\readability\images\B\er_directed\B_er_directed_0000_sfdp.png,3314,1660,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,5487,176,47.09,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E6)
+(E11, E6)
+(E6, E1)
+(E1, E7)
+(E10, E11)
+(E10, E8)
+(E10, E4)
+(E10, E5)
+(E8, E3)
+(E8, E9)
+(E8, E4)
+(E4, E6)
+(E4, E1)
+(E2, E6)
+(E2, E4)
+(E7, E2)
+(E5, E9)
+(E5, E2)
+(E5, E8)
+(E9, E3)
+(E1, E11)
+
+Answer: 21",21,True,False,,,,,,-1.0,1.0,>20
+B_ba_directed_0027_sfdp_edge_number_query,B_ba_directed_0027_sfdp,B,ba_directed_0027,ba,directed,sfdp,readable,sequential,True,15,36,2,0,29,1.19,data\generated\readability\images\B\ba_directed\B_ba_directed_0027_sfdp.png,3117,2055,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",36,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,34,,stop,6287,279,82.15,,"Based on the provided graph, here is the list of edges:
+
+(E10, E9)
+(E8, E9)
+(E8, E10)
+(E14, E10)
+(E9, E6)
+(E3, E9)
+(E4, E8)
+(E5, E8)
+(E15, E8)
+(E14, E6)
+(E6, E3)
+(E3, E4)
+(E5, E4)
+(E3, E5)
+(E7, E3)
+(E7, E5)
+(E7, E6)
+(E1, E3)
+(E11, E3)
+(E1, E6)
+(E1, E12)
+(E1, E11)
+(E1, E7)
+(E2, E6)
+(E14, E12)
+(E1, E2)
+(E5, E15)
+(E7, E15)
+(E13, E15)
+(E5, E13)
+(E13, E7)
+(E13, E11)
+(E12, E3)
+(E12, E5)
+
+Answer: 34",34,True,False,,,,,,-2.0,2.0,>20
+B_er_directed_0005_sfdp_edge_number_query,B_er_directed_0005_sfdp,B,er_directed_0005,er,directed,sfdp,readable,sequential,True,9,10,0,0,0,1.78,data\generated\readability\images\B\er_directed\B_er_directed_0005_sfdp.png,3429,1163,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,3931,92,19.49,,"Based on the provided graph, here are the edges listed one per line:
+
+(E8, E3)
+(E1, E3)
+(E7, E1)
+(E1, E6)
+(E7, E4)
+(E7, E9)
+(E9, E4)
+(E9, E2)
+(E2, E4)
+(E9, E6)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0002_sfdp_edge_number_query,B_er_directed_0002_sfdp,B,er_directed_0002,er,directed,sfdp,readable,sequential,True,12,22,0,0,8,1.25,data\generated\readability\images\B\er_directed\B_er_directed_0002_sfdp.png,3150,1407,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,4391,190,54.52,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E4, E1)
+(E11, E1)
+(E12, E1)
+(E11, E2)
+(E12, E2)
+(E9, E3)
+(E8, E3)
+(E4, E5)
+(E6, E5)
+(E10, E5)
+(E6, E4)
+(E7, E4)
+(E6, E7)
+(E7, E10)
+(E12, E10)
+(E12, E9)
+(E11, E9)
+(E8, E11)
+(E12, E8)
+(E4, E11)
+(E4, E12)
+
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_er_directed_0006_sfdp_edge_number_query,B_er_directed_0006_sfdp,B,er_directed_0006,er,directed,sfdp,readable,sequential,True,9,13,0,0,3,1.17,data\generated\readability\images\B\er_directed\B_er_directed_0006_sfdp.png,3413,2406,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,8104,113,28.32,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E8)
+(E8, E4)
+(E8, E9)
+(E4, E2)
+(E9, E2)
+(E9, E6)
+(E4, E6)
+(E7, E4)
+(E7, E9)
+(E7, E5)
+(E5, E3)
+(E6, E7)
+(E6, E1)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0008_sfdp_edge_number_query,B_er_directed_0008_sfdp,B,er_directed_0008,er,directed,sfdp,readable,sequential,True,10,11,0,0,0,1.19,data\generated\readability\images\B\er_directed\B_er_directed_0008_sfdp.png,3050,1967,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",11,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,11,,stop,5874,102,19.33,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E3, E9)
+(E3, E6)
+(E9, E10)
+(E9, E2)
+(E10, E1)
+(E1, E5)
+(E5, E2)
+(E5, E6)
+(E5, E7)
+(E6, E7)
+(E8, E7)
+
+Answer: 11",11,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0007_sfdp_edge_number_query,B_er_directed_0007_sfdp,B,er_directed_0007,er,directed,sfdp,readable,sequential,True,13,13,0,0,0,1.32,data\generated\readability\images\B\er_directed\B_er_directed_0007_sfdp.png,4185,1364,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,5712,124,26.38,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E2)
+(E2, E8)
+(E8, E6)
+(E6, E7)
+(E12, E6)
+(E12, E7)
+(E11, E12)
+(E11, E10)
+(E3, E11)
+(E11, E1)
+(E1, E13)
+(E13, E9)
+(E13, E4)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0004_sfdp_edge_number_query,B_er_directed_0004_sfdp,B,er_directed_0004,er,directed,sfdp,readable,sequential,True,15,25,1,0,11,1.13,data\generated\readability\images\B\er_directed\B_er_directed_0004_sfdp.png,4423,3033,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",25,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,26,,stop,13189,233,60.89,,"Based on the provided graph image, here is the list of edges (directed from start node to end node):
+
+(E3, E14)
+(E3, E7)
+(E5, E3)
+(E5, E4)
+(E1, E5)
+(E1, E14)
+(E1, E13)
+(E4, E8)
+(E4, E14)
+(E6, E1)
+(E6, E4)
+(E6, E5)
+(E6, E7)
+(E6, E13)
+(E2, E4)
+(E2, E1)
+(E2, E13)
+(E11, E13)
+(E7, E11)
+(E9, E11)
+(E15, E13)
+(E15, E11)
+(E15, E10)
+(E12, E2)
+(E12, E13)
+(E10, E12)
+
+Answer: 26",26,True,False,,,,,,1.0,1.0,>20
+B_er_directed_0010_sfdp_edge_number_query,B_er_directed_0010_sfdp,B,er_directed_0010,er,directed,sfdp,readable,sequential,True,9,11,0,0,0,1.57,data\generated\readability\images\B\er_directed\B_er_directed_0010_sfdp.png,3478,2018,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",11,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,11,,stop,6946,99,25.23,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E7)
+(E7, E5)
+(E3, E6)
+(E3, E9)
+(E6, E5)
+(E6, E1)
+(E6, E9)
+(E5, E1)
+(E4, E5)
+(E1, E8)
+(E8, E4)
+
+Answer: 11",11,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0009_sfdp_edge_number_query,B_er_directed_0009_sfdp,B,er_directed_0009,er,directed,sfdp,readable,sequential,True,10,17,0,0,2,1.45,data\generated\readability\images\B\er_directed\B_er_directed_0009_sfdp.png,3742,1696,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,6280,126,25.85,,"(E1, E2)
+(E2, E6)
+(E3, E1)
+(E4, E1)
+(E4, E3)
+(E5, E2)
+(E5, E3)
+(E5, E8)
+(E5, E9)
+(E6, E5)
+(E6, E7)
+(E6, E9)
+(E7, E5)
+(E7, E10)
+(E8, E2)
+(E8, E3)
+(E9, E7)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0013_sfdp_edge_number_query,B_er_directed_0013_sfdp,B,er_directed_0013,er,directed,sfdp,readable,sequential,True,8,8,0,0,0,2.22,data\generated\readability\images\B\er_directed\B_er_directed_0013_sfdp.png,3098,1960,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,5996,78,19.28,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E7)
+(E7, E3)
+(E3, E8)
+(E8, E1)
+(E3, E5)
+(E2, E5)
+(E2, E4)
+(E4, E7)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_er_directed_0012_sfdp_edge_number_query,B_er_directed_0012_sfdp,B,er_directed_0012,er,directed,sfdp,readable,sequential,True,8,13,0,0,2,2.02,data\generated\readability\images\B\er_directed\B_er_directed_0012_sfdp.png,2925,1805,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,5175,106,45.34,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E8)
+(E8, E5)
+(E8, E7)
+(E5, E1)
+(E1, E2)
+(E1, E8)
+(E3, E4)
+(E3, E5)
+(E7, E1)
+(E7, E3)
+(E7, E6)
+(E6, E3)
+
+Answer: 12",12,True,False,,,,,,-1.0,1.0,10-20
+B_er_directed_0015_sfdp_edge_number_query,B_er_directed_0015_sfdp,B,er_directed_0015,er,directed,sfdp,readable,sequential,True,8,13,0,0,1,1.77,data\generated\readability\images\B\er_directed\B_er_directed_0015_sfdp.png,2391,1742,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,4129,113,38.01,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E4)
+(E5, E1)
+(E5, E3)
+(E1, E3)
+(E1, E7)
+(E8, E5)
+(E4, E6)
+(E6, E8)
+(E7, E8)
+(E3, E7)
+(E2, E3)
+(E2, E6)
+(E2, E7)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0019_sfdp_edge_number_query,B_er_directed_0019_sfdp,B,er_directed_0019,er,directed,sfdp,readable,sequential,True,8,5,0,0,0,1.11,data\generated\readability\images\B\er_directed\B_er_directed_0019_sfdp.png,3409,517,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",5,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,5,,stop,1791,57,7.83,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E3, E1)
+(E4, E3)
+(E5, E6)
+(E6, E8)
+(E8, E2)
+
+Answer: 5",5,True,True,,,,,,0.0,0.0,<10
+B_er_directed_0014_sfdp_edge_number_query,B_er_directed_0014_sfdp,B,er_directed_0014,er,directed,sfdp,readable,sequential,True,14,22,0,0,4,1.19,data\generated\readability\images\B\er_directed\B_er_directed_0014_sfdp.png,3732,2119,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,7801,177,61.19,,"(E10, E7)
+(E10, E13)
+(E14, E5)
+(E14, E12)
+(E11, E5)
+(E11, E13)
+(E11, E4)
+(E8, E11)
+(E4, E7)
+(E4, E1)
+(E1, E13)
+(E1, E12)
+(E1, E9)
+(E12, E7)
+(E12, E9)
+(E2, E12)
+(E3, E4)
+(E3, E9)
+(E6, E3)
+(E6, E8)
+(E5, E4)
+(E13, E4)
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_er_directed_0016_sfdp_edge_number_query,B_er_directed_0016_sfdp,B,er_directed_0016,er,directed,sfdp,readable,sequential,True,14,14,0,0,0,1.4100000000000001,data\generated\readability\images\B\er_directed\B_er_directed_0016_sfdp.png,3012,2423,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,7223,128,46.66,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E2)
+(E3, E4)
+(E13, E3)
+(E13, E7)
+(E7, E2)
+(E7, E5)
+(E3, E6)
+(E6, E8)
+(E6, E10)
+(E10, E8)
+(E14, E10)
+(E14, E9)
+(E9, E7)
+(E9, E11)
+
+Answer: 14",14,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0018_sfdp_edge_number_query,B_er_directed_0018_sfdp,B,er_directed_0018,er,directed,sfdp,readable,sequential,True,14,15,0,0,1,1.63,data\generated\readability\images\B\er_directed\B_er_directed_0018_sfdp.png,3277,2497,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,16,,stop,8035,145,63.08,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E12)
+(E1, E6)
+(E4, E6)
+(E6, E12)
+(E6, E10)
+(E12, E8)
+(E13, E6)
+(E13, E9)
+(E10, E13)
+(E3, E12)
+(E3, E9)
+(E3, E11)
+(E3, E7)
+(E9, E3)
+(E5, E9)
+(E7, E10)
+
+Answer: 16",16,True,False,,,,,,1.0,1.0,10-20
+B_er_directed_0017_sfdp_edge_number_query,B_er_directed_0017_sfdp,B,er_directed_0017,er,directed,sfdp,readable,sequential,True,13,18,0,0,2,1.13,data\generated\readability\images\B\er_directed\B_er_directed_0017_sfdp.png,3021,1957,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,5813,168,65.79,,"Based on the provided graph, here are the edges listed one per line in the form (start node, end node):
+
+(E9, E5)
+(E9, E3)
+(E5, E11)
+(E8, E9)
+(E13, E8)
+(E13, E12)
+(E12, E6)
+(E6, E7)
+(E7, E8)
+(E1, E7)
+(E1, E11)
+(E1, E3)
+(E11, E7)
+(E3, E11)
+(E2, E3)
+(E2, E11)
+(E10, E2)
+(E10, E7)
+
+Answer: 18",18,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0011_sfdp_edge_number_query,B_er_directed_0011_sfdp,B,er_directed_0011,er,directed,sfdp,readable,sequential,True,15,36,3,1,37,1.43,data\generated\readability\images\B\er_directed\B_er_directed_0011_sfdp.png,3270,2530,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",36,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,34,,stop,8137,286,95.59,,"Based on the provided graph, here is the list of edges:
+
+(E3, E12)
+(E14, E3)
+(E14, E7)
+(E14, E1)
+(E11, E14)
+(E11, E12)
+(E11, E7)
+(E1, E7)
+(E1, E8)
+(E1, E5)
+(E2, E14)
+(E2, E11)
+(E2, E7)
+(E2, E4)
+(E2, E6)
+(E12, E10)
+(E12, E6)
+(E9, E14)
+(E9, E2)
+(E9, E10)
+(E9, E15)
+(E4, E11)
+(E4, E9)
+(E4, E15)
+(E6, E2)
+(E6, E4)
+(E6, E8)
+(E6, E15)
+(E6, E13)
+(E10, E15)
+(E15, E6)
+(E13, E6)
+(E13, E15)
+(E13, E5)
+
+Answer: 34",34,True,False,,,,,,-2.0,2.0,>20
+B_er_directed_0021_sfdp_edge_number_query,B_er_directed_0021_sfdp,B,er_directed_0021,er,directed,sfdp,readable,sequential,True,10,15,0,0,3,1.56,data\generated\readability\images\B\er_directed\B_er_directed_0021_sfdp.png,2383,2030,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,4741,133,46.64,,"Based on the provided graph image, here is the list of edges (directed arrows) from start node to end node:
+
+(E1, E5)
+(E1, E3)
+(E1, E2)
+(E2, E3)
+(E4, E2)
+(E4, E7)
+(E5, E9)
+(E5, E6)
+(E5, E4)
+(E6, E3)
+(E6, E10)
+(E9, E6)
+(E10, E6)
+(E10, E7)
+
+Answer: 14",14,True,False,,,,,,-1.0,1.0,10-20
+B_er_directed_0023_sfdp_edge_number_query,B_er_directed_0023_sfdp,B,er_directed_0023,er,directed,sfdp,readable,sequential,True,12,12,0,0,0,1.04,data\generated\readability\images\B\er_directed\B_er_directed_0023_sfdp.png,2693,1545,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,4111,114,44.63,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E1)
+(E8, E11)
+(E8, E6)
+(E11, E6)
+(E11, E7)
+(E5, E7)
+(E5, E12)
+(E10, E5)
+(E2, E7)
+(E2, E10)
+(E2, E3)
+(E10, E3)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0025_sfdp_edge_number_query,B_er_directed_0025_sfdp,B,er_directed_0025,er,directed,sfdp,readable,sequential,True,13,8,0,0,0,1.26,data\generated\readability\images\B\er_directed\B_er_directed_0025_sfdp.png,3643,1205,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,4411,83,25.09,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E11)
+(E11, E3)
+(E3, E10)
+(E10, E7)
+(E8, E13)
+(E8, E9)
+(E1, E2)
+(E5, E11)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_er_directed_0024_sfdp_edge_number_query,B_er_directed_0024_sfdp,B,er_directed_0024,er,directed,sfdp,readable,sequential,True,11,10,0,0,0,0.98,data\generated\readability\images\B\er_directed\B_er_directed_0024_sfdp.png,2976,1475,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,4357,98,31.64,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E1)
+(E5, E1)
+(E10, E1)
+(E1, E2)
+(E2, E6)
+(E10, E6)
+(E10, E11)
+(E6, E3)
+(E3, E11)
+(E8, E9)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0022_sfdp_edge_number_query,B_er_directed_0022_sfdp,B,er_directed_0022,er,directed,sfdp,readable,sequential,True,10,17,0,0,4,1.78,data\generated\readability\images\B\er_directed\B_er_directed_0022_sfdp.png,3600,2225,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,7919,144,58.75,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E6)
+(E3, E4)
+(E3, E6)
+(E3, E5)
+(E3, E7)
+(E6, E8)
+(E6, E2)
+(E2, E4)
+(E2, E5)
+(E5, E6)
+(E5, E9)
+(E7, E5)
+(E7, E1)
+(E10, E8)
+(E10, E2)
+(E1, E2)
+(E1, E10)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0020_sfdp_edge_number_query,B_er_directed_0020_sfdp,B,er_directed_0020,er,directed,sfdp,readable,sequential,True,12,27,4,1,19,1.42,data\generated\readability\images\B\er_directed\B_er_directed_0020_sfdp.png,3370,1992,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",27,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,23,,stop,6589,191,68.32,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E7, E2)
+(E10, E2)
+(E12, E2)
+(E8, E1)
+(E4, E1)
+(E10, E7)
+(E7, E11)
+(E5, E11)
+(E7, E8)
+(E4, E7)
+(E10, E4)
+(E12, E3)
+(E10, E3)
+(E4, E9)
+(E4, E3)
+(E9, E8)
+(E8, E5)
+(E6, E8)
+(E6, E3)
+(E6, E4)
+(E9, E6)
+(E4, E6)
+
+Answer: 23",23,True,False,,,,,,-4.0,4.0,>20
+B_er_directed_0026_sfdp_edge_number_query,B_er_directed_0026_sfdp,B,er_directed_0026,er,directed,sfdp,readable,sequential,True,7,10,0,0,2,2.15,data\generated\readability\images\B\er_directed\B_er_directed_0026_sfdp.png,2258,1506,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,3416,92,32.09,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E7)
+(E1, E4)
+(E1, E2)
+(E7, E6)
+(E2, E6)
+(E6, E4)
+(E6, E5)
+(E5, E3)
+(E3, E1)
+(E4, E3)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0028_sfdp_edge_number_query,B_er_directed_0028_sfdp,B,er_directed_0028,er,directed,sfdp,readable,sequential,True,7,5,0,0,0,1.5,data\generated\readability\images\B\er_directed\B_er_directed_0028_sfdp.png,2797,1215,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",5,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,5,,stop,3385,57,20.32,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E1)
+(E7, E6)
+(E5, E7)
+(E5, E2)
+(E6, E3)
+
+Answer: 5",5,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0000_sfdp_edge_number_query,B_sbm_directed_0000_sfdp,B,sbm_directed_0000,sbm,directed,sfdp,readable,sequential,True,10,10,0,0,0,1.7000000000000002,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0000_sfdp.png,3089,1265,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,3959,93,22.89,,"Based on the provided graph, here are the edges listed one per line:
+
+(E6, E7)
+(E6, E8)
+(E2, E7)
+(E2, E1)
+(E5, E2)
+(E5, E1)
+(E1, E8)
+(E3, E2)
+(E3, E4)
+(E10, E3)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_er_directed_0029_sfdp_edge_number_query,B_er_directed_0029_sfdp,B,er_directed_0029,er,directed,sfdp,readable,sequential,True,10,16,0,0,1,1.18,data\generated\readability\images\B\er_directed\B_er_directed_0029_sfdp.png,3144,1053,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",16,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,3313,129,30.99,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E10)
+(E2, E10)
+(E2, E7)
+(E2, E8)
+(E8, E3)
+(E8, E4)
+(E3, E1)
+(E5, E3)
+(E5, E1)
+(E5, E6)
+(E5, E4)
+(E1, E6)
+(E9, E1)
+(E6, E9)
+(E4, E9)
+
+Answer: 15",15,True,False,,,,,,-1.0,1.0,10-20
+B_sbm_directed_0002_sfdp_edge_number_query,B_sbm_directed_0002_sfdp,B,sbm_directed_0002,sbm,directed,sfdp,readable,sequential,True,12,16,0,0,1,0.98,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0002_sfdp.png,3243,1114,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",16,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,16,,stop,3614,140,22.56,,"Based on the provided graph, here are the edges listed one per line:
+
+(E12, E3)
+(E12, E2)
+(E3, E1)
+(E2, E1)
+(E2, E8)
+(E2, E9)
+(E9, E1)
+(E9, E7)
+(E7, E2)
+(E7, E5)
+(E8, E1)
+(E8, E6)
+(E6, E5)
+(E6, E11)
+(E10, E6)
+(E10, E11)
+
+Answer: 16",16,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0003_sfdp_edge_number_query,B_sbm_directed_0003_sfdp,B,sbm_directed_0003,sbm,directed,sfdp,readable,sequential,True,11,15,0,0,1,1.35,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0003_sfdp.png,3641,2768,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,9883,127,16.53,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E11)
+(E11, E5)
+(E11, E3)
+(E5, E3)
+(E5, E10)
+(E10, E3)
+(E10, E8)
+(E10, E6)
+(E8, E3)
+(E8, E4)
+(E3, E4)
+(E4, E7)
+(E7, E1)
+(E9, E7)
+
+Answer: 14",14,True,False,,,,,,-1.0,1.0,10-20
+B_er_directed_0027_sfdp_edge_number_query,B_er_directed_0027_sfdp,B,er_directed_0027,er,directed,sfdp,readable,sequential,True,14,26,0,0,11,1.06,data\generated\readability\images\B\er_directed\B_er_directed_0027_sfdp.png,3185,2235,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",26,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,27,,stop,7079,227,44.35,,"Based on the provided graph, here are the edges listed one per line:
+
+(E13, E4)
+(E12, E14)
+(E12, E13)
+(E13, E14)
+(E14, E3)
+(E14, E5)
+(E12, E1)
+(E5, E13)
+(E5, E7)
+(E5, E11)
+(E11, E5)
+(E3, E13)
+(E3, E8)
+(E7, E8)
+(E1, E3)
+(E1, E5)
+(E1, E6)
+(E1, E9)
+(E9, E1)
+(E9, E3)
+(E9, E8)
+(E9, E6)
+(E8, E10)
+(E8, E2)
+(E2, E1)
+(E4, E10)
+(E5, E6)
+
+Answer: 27",27,True,False,,,,,,1.0,1.0,>20
+B_sbm_directed_0005_sfdp_edge_number_query,B_sbm_directed_0005_sfdp,B,sbm_directed_0005,sbm,directed,sfdp,readable,sequential,True,7,8,0,0,0,1.62,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0005_sfdp.png,3183,799,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,2554,87,7.04,,"Based on the provided graph image, here are the edges listed one per line in the form (start node, end node):
+
+(E1, E3)
+(E7, E1)
+(E7, E6)
+(E6, E3)
+(E6, E5)
+(E6, E2)
+(E2, E5)
+(E4, E2)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0001_sfdp_edge_number_query,B_sbm_directed_0001_sfdp,B,sbm_directed_0001,sbm,directed,sfdp,readable,sequential,True,11,23,0,0,10,1.28,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0001_sfdp.png,3154,1984,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",23,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,6217,179,24.11,,"Based on the provided graph, here is the list of edges:
+
+(E3, E8)
+(E3, E6)
+(E3, E7)
+(E8, E4)
+(E8, E2)
+(E8, E5)
+(E6, E7)
+(E6, E5)
+(E2, E3)
+(E2, E4)
+(E2, E1)
+(E2, E10)
+(E4, E6)
+(E4, E11)
+(E4, E5)
+(E5, E1)
+(E9, E4)
+(E9, E5)
+(E9, E11)
+(E9, E10)
+(E7, E1)
+(E1, E10)
+
+Answer: 22",22,True,False,,,,,,-1.0,1.0,>20
+B_sbm_directed_0007_sfdp_edge_number_query,B_sbm_directed_0007_sfdp,B,sbm_directed_0007,sbm,directed,sfdp,readable,sequential,True,7,3,0,0,0,1.17,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0007_sfdp.png,2418,683,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",3,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,3,,stop,1675,43,7.24,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E7, E2)
+(E7, E4)
+(E3, E6)
+
+Answer: 3",3,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0004_sfdp_edge_number_query,B_sbm_directed_0004_sfdp,B,sbm_directed_0004,sbm,directed,sfdp,readable,sequential,True,15,20,0,0,2,0.99,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0004_sfdp.png,2771,2330,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",20,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,20,,stop,6430,179,52.55,,"Based on the provided graph, here are the edges listed one per line:
+
+(E15, E14)
+(E15, E8)
+(E15, E4)
+(E12, E4)
+(E10, E12)
+(E10, E14)
+(E14, E11)
+(E14, E9)
+(E9, E13)
+(E13, E11)
+(E13, E3)
+(E8, E1)
+(E1, E7)
+(E7, E4)
+(E7, E10)
+(E6, E7)
+(E2, E6)
+(E2, E5)
+(E5, E1)
+(E5, E3)
+
+Answer: 20",20,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0008_sfdp_edge_number_query,B_sbm_directed_0008_sfdp,B,sbm_directed_0008,sbm,directed,sfdp,readable,sequential,True,10,7,0,0,0,1.37,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0008_sfdp.png,2943,1324,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,3851,72,48.88,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E7)
+(E10, E2)
+(E2, E7)
+(E8, E6)
+(E6, E7)
+(E6, E9)
+
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0010_sfdp_edge_number_query,B_sbm_directed_0010_sfdp,B,sbm_directed_0010,sbm,directed,sfdp,readable,sequential,True,10,9,0,0,0,2.2800000000000002,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0010_sfdp.png,4510,1833,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,8116,70,49.03,,"(E4, E9)
+(E9, E6)
+(E8, E10)
+(E2, E1)
+(E2, E10)
+(E2, E5)
+(E5, E7)
+(E3, E2)
+(E3, E5)
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0009_sfdp_edge_number_query,B_sbm_directed_0009_sfdp,B,sbm_directed_0009,sbm,directed,sfdp,readable,sequential,True,11,15,0,0,1,1.3900000000000001,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0009_sfdp.png,3926,2392,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,9304,132,55.75,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E9)
+(E9, E7)
+(E7, E6)
+(E7, E3)
+(E4, E6)
+(E4, E7)
+(E8, E4)
+(E8, E3)
+(E6, E8)
+(E6, E5)
+(E3, E5)
+(E5, E11)
+(E11, E3)
+(E10, E11)
+(E10, E1)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0011_sfdp_edge_number_query,B_sbm_directed_0011_sfdp,B,sbm_directed_0011,sbm,directed,sfdp,readable,sequential,True,10,15,0,0,3,1.27,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0011_sfdp.png,3268,1921,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6199,131,55.63,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E2)
+(E5, E10)
+(E5, E3)
+(E1, E10)
+(E1, E4)
+(E2, E10)
+(E8, E1)
+(E8, E2)
+(E8, E3)
+(E7, E2)
+(E7, E10)
+(E7, E6)
+(E6, E3)
+(E3, E4)
+(E9, E4)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0013_sfdp_edge_number_query,B_sbm_directed_0013_sfdp,B,sbm_directed_0013,sbm,directed,sfdp,readable,sequential,True,10,13,0,0,1,1.45,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0013_sfdp.png,2948,1500,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,4403,114,33.2,,"Based on the provided graph, here are the edges listed one per line:
+
+(E10, E2)
+(E6, E2)
+(E6, E4)
+(E2, E5)
+(E2, E3)
+(E2, E4)
+(E3, E5)
+(E3, E9)
+(E3, E4)
+(E5, E1)
+(E5, E7)
+(E1, E9)
+(E9, E7)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0006_sfdp_edge_number_query,B_sbm_directed_0006_sfdp,B,sbm_directed_0006,sbm,directed,sfdp,readable,sequential,True,12,31,0,0,16,1.12,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0006_sfdp.png,2887,2178,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",31,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,29,,stop,6199,241,89.92,,"Based on the provided graph, here is the list of edges:
+
+(E2, E3)
+(E3, E5)
+(E5, E7)
+(E7, E3)
+(E7, E8)
+(E7, E12)
+(E7, E11)
+(E7, E6)
+(E1, E9)
+(E1, E8)
+(E1, E11)
+(E1, E4)
+(E9, E2)
+(E9, E8)
+(E9, E11)
+(E2, E12)
+(E8, E3)
+(E8, E2)
+(E12, E8)
+(E12, E11)
+(E12, E4)
+(E11, E12)
+(E11, E10)
+(E11, E4)
+(E4, E9)
+(E4, E10)
+(E10, E3)
+(E10, E7)
+(E10, E6)
+
+Answer: 29",29,True,False,,,,,,-2.0,2.0,>20
+B_sbm_directed_0014_sfdp_edge_number_query,B_sbm_directed_0014_sfdp,B,sbm_directed_0014,sbm,directed,sfdp,readable,sequential,True,9,9,0,0,0,1.9500000000000002,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0014_sfdp.png,3725,1301,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,4835,85,36.56,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E1)
+(E7, E6)
+(E2, E7)
+(E5, E2)
+(E4, E7)
+(E4, E9)
+(E9, E5)
+(E3, E9)
+(E8, E7)
+
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0012_sfdp_edge_number_query,B_sbm_directed_0012_sfdp,B,sbm_directed_0012,sbm,directed,sfdp,readable,sequential,True,11,17,0,0,0,1.48,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0012_sfdp.png,3478,1938,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,6728,154,87.9,,"Based on the provided graph, here are the edges listed one per line:
+
+(E9, E3)
+(E5, E9)
+(E5, E3)
+(E3, E7)
+(E8, E3)
+(E8, E7)
+(E8, E6)
+(E6, E3)
+(E6, E7)
+(E6, E2)
+(E2, E7)
+(E2, E1)
+(E3, E10)
+(E10, E6)
+(E11, E10)
+(E11, E6)
+(E4, E6)
+(E4, E11)
+
+Answer: 18",18,True,False,,,,,,1.0,1.0,10-20
+B_sbm_directed_0015_sfdp_edge_number_query,B_sbm_directed_0015_sfdp,B,sbm_directed_0015,sbm,directed,sfdp,readable,sequential,True,13,21,0,0,2,1.49,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0015_sfdp.png,3013,2019,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",21,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,6001,183,74.32,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E6)
+(E7, E5)
+(E7, E9)
+(E4, E6)
+(E4, E7)
+(E2, E4)
+(E2, E5)
+(E2, E10)
+(E6, E1)
+(E13, E4)
+(E13, E1)
+(E13, E12)
+(E10, E1)
+(E10, E13)
+(E3, E10)
+(E3, E9)
+(E11, E5)
+(E11, E3)
+(E11, E12)
+(E8, E9)
+(E8, E11)
+
+Answer: 21",21,True,True,,,,,,0.0,0.0,>20
+B_sbm_directed_0018_sfdp_edge_number_query,B_sbm_directed_0018_sfdp,B,sbm_directed_0018,sbm,directed,sfdp,readable,sequential,True,13,15,0,0,1,1.73,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0018_sfdp.png,3868,2433,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,9275,117,56.68,,"(E1, E5)
+(E1, E4)
+(E1, E3)
+(E6, E1)
+(E4, E13)
+(E4, E7)
+(E4, E12)
+(E7, E13)
+(E2, E7)
+(E2, E12)
+(E2, E8)
+(E8, E7)
+(E8, E1)
+(E8, E9)
+(E10, E11)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0017_sfdp_edge_number_query,B_sbm_directed_0017_sfdp,B,sbm_directed_0017,sbm,directed,sfdp,readable,sequential,True,12,19,1,0,5,1.37,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0017_sfdp.png,3441,1554,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",19,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,5371,182,80.63,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E2)
+(E11, E1)
+(E11, E9)
+(E1, E8)
+(E1, E7)
+(E2, E5)
+(E5, E2)
+(E5, E8)
+(E5, E1)
+(E10, E2)
+(E10, E8)
+(E10, E1)
+(E10, E12)
+(E10, E4)
+(E10, E3)
+(E6, E7)
+(E9, E6)
+(E12, E5)
+(E12, E9)
+(E4, E12)
+(E4, E3)
+
+Answer: 21",21,True,False,,,,,,2.0,2.0,10-20
+B_sbm_directed_0019_sfdp_edge_number_query,B_sbm_directed_0019_sfdp,B,sbm_directed_0019,sbm,directed,sfdp,readable,sequential,True,13,15,0,0,0,1.78,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0019_sfdp.png,3041,2130,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6444,138,51.97,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E10, E4)
+(E10, E1)
+(E4, E7)
+(E4, E11)
+(E1, E4)
+(E2, E1)
+(E5, E7)
+(E5, E3)
+(E13, E3)
+(E13, E11)
+(E13, E9)
+(E9, E12)
+(E12, E1)
+(E12, E6)
+(E6, E9)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0016_sfdp_edge_number_query,B_sbm_directed_0016_sfdp,B,sbm_directed_0016,sbm,directed,sfdp,readable,sequential,True,12,21,1,0,6,1.11,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0016_sfdp.png,3388,1878,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",21,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,24,,stop,6333,200,81.09,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E5, E2)
+(E4, E2)
+(E12, E5)
+(E5, E4)
+(E9, E5)
+(E9, E4)
+(E6, E9)
+(E8, E4)
+(E8, E6)
+(E8, E3)
+(E11, E1)
+(E11, E12)
+(E5, E11)
+(E5, E7)
+(E7, E5)
+(E7, E4)
+(E10, E5)
+(E10, E4)
+(E10, E7)
+(E3, E1)
+(E3, E11)
+(E3, E7)
+(E3, E10)
+
+Answer: 24",24,True,False,,,,,,3.0,3.0,>20
+B_sbm_directed_0020_sfdp_edge_number_query,B_sbm_directed_0020_sfdp,B,sbm_directed_0020,sbm,directed,sfdp,readable,sequential,True,13,19,0,0,2,1.05,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0020_sfdp.png,3356,1345,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",19,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,19,,stop,4489,163,51.72,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E8)
+(E4, E8)
+(E4, E9)
+(E5, E4)
+(E5, E6)
+(E5, E10)
+(E5, E3)
+(E9, E10)
+(E10, E13)
+(E13, E2)
+(E13, E3)
+(E2, E10)
+(E2, E3)
+(E2, E7)
+(E7, E3)
+(E7, E1)
+(E1, E2)
+(E3, E1)
+(E6, E8)
+
+Answer: 19",19,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0021_sfdp_edge_number_query,B_sbm_directed_0021_sfdp,B,sbm_directed_0021,sbm,directed,sfdp,readable,sequential,True,11,18,0,0,3,1.69,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0021_sfdp.png,2883,2496,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,19,,stop,7099,162,50.84,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E9)
+(E7, E3)
+(E7, E4)
+(E9, E3)
+(E4, E9)
+(E4, E2)
+(E3, E8)
+(E3, E2)
+(E3, E1)
+(E2, E4)
+(E2, E10)
+(E1, E10)
+(E10, E11)
+(E11, E4)
+(E11, E5)
+(E8, E11)
+(E5, E4)
+(E5, E8)
+(E6, E5)
+
+Answer: 19",19,True,False,,,,,,1.0,1.0,10-20
+B_sbm_directed_0022_sfdp_edge_number_query,B_sbm_directed_0022_sfdp,B,sbm_directed_0022,sbm,directed,sfdp,readable,sequential,True,9,15,0,0,3,1.75,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0022_sfdp.png,2646,2048,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,5391,127,29.66,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E6)
+(E9, E7)
+(E2, E7)
+(E2, E9)
+(E5, E9)
+(E6, E2)
+(E2, E3)
+(E2, E1)
+(E5, E2)
+(E5, E1)
+(E6, E4)
+(E3, E8)
+(E2, E8)
+(E5, E8)
+(E8, E4)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0023_sfdp_edge_number_query,B_sbm_directed_0023_sfdp,B,sbm_directed_0023,sbm,directed,sfdp,readable,sequential,True,12,22,0,0,9,1.4100000000000001,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0023_sfdp.png,3264,2594,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,8341,179,57.22,,"Based on the provided graph, here are the edges listed one per line:
+
+(E9, E10)
+(E2, E1)
+(E1, E11)
+(E6, E1)
+(E6, E9)
+(E10, E2)
+(E2, E11)
+(E6, E11)
+(E2, E4)
+(E10, E8)
+(E8, E2)
+(E11, E7)
+(E8, E11)
+(E8, E6)
+(E6, E3)
+(E5, E4)
+(E5, E10)
+(E7, E5)
+(E8, E7)
+(E3, E8)
+(E8, E12)
+
+Answer: 21",21,True,False,,,,,,-1.0,1.0,>20
+B_sbm_directed_0025_sfdp_edge_number_query,B_sbm_directed_0025_sfdp,B,sbm_directed_0025,sbm,directed,sfdp,readable,sequential,True,11,12,0,0,0,1.98,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0025_sfdp.png,2919,1864,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,5357,110,55.99,,"Based on the provided graph, here are the edges listed one per line:
+
+(E9, E4)
+(E4, E6)
+(E11, E6)
+(E8, E4)
+(E8, E3)
+(E8, E10)
+(E3, E6)
+(E7, E3)
+(E7, E1)
+(E5, E10)
+(E2, E10)
+(E2, E1)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0026_sfdp_edge_number_query,B_sbm_directed_0026_sfdp,B,sbm_directed_0026,sbm,directed,sfdp,readable,sequential,True,10,15,0,0,3,1.05,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0026_sfdp.png,2561,2006,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,5119,131,79.84,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E2)
+(E9, E2)
+(E2, E10)
+(E2, E1)
+(E10, E4)
+(E10, E7)
+(E4, E7)
+(E4, E8)
+(E1, E7)
+(E8, E1)
+(E7, E8)
+(E5, E10)
+(E5, E8)
+(E6, E9)
+(E6, E5)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0028_sfdp_edge_number_query,B_sbm_directed_0028_sfdp,B,sbm_directed_0028,sbm,directed,sfdp,readable,sequential,True,11,18,0,0,3,1.77,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0028_sfdp.png,2649,2049,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,5391,155,75.76,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E1)
+(E9, E1)
+(E9, E6)
+(E7, E6)
+(E9, E5)
+(E10, E5)
+(E10, E1)
+(E9, E3)
+(E10, E3)
+(E7, E3)
+(E9, E4)
+(E3, E4)
+(E9, E2)
+(E2, E10)
+(E11, E10)
+(E7, E8)
+(E2, E8)
+(E8, E4)
+
+Answer: 18",18,True,True,,,,,,0.0,0.0,10-20
+B_sbm_directed_0027_sfdp_edge_number_query,B_sbm_directed_0027_sfdp,B,sbm_directed_0027,sbm,directed,sfdp,readable,sequential,True,12,22,0,0,9,1.609999999999999,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0027_sfdp.png,3862,2259,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,21,,stop,8670,181,85.59,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E2, E7)
+(E3, E2)
+(E3, E12)
+(E4, E2)
+(E5, E9)
+(E6, E12)
+(E8, E2)
+(E8, E4)
+(E8, E5)
+(E8, E6)
+(E8, E10)
+(E9, E7)
+(E9, E11)
+(E9, E6)
+(E10, E12)
+(E10, E6)
+(E11, E7)
+(E11, E4)
+(E11, E8)
+(E11, E10)
+
+Answer: 21",21,True,False,,,,,,-1.0,1.0,>20
+B_sfn_directed_0000_sfdp_edge_number_query,B_sfn_directed_0000_sfdp,B,sfn_directed_0000,sfn,directed,sfdp,readable,sequential,True,7,8,0,0,0,2.51,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0000_sfdp.png,2980,1839,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,5380,77,51.84,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E2)
+(E7, E2)
+(E6, E2)
+(E2, E1)
+(E2, E3)
+(E1, E2)
+(E1, E4)
+(E3, E1)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sbm_directed_0024_sfdp_edge_number_query,B_sbm_directed_0024_sfdp,B,sbm_directed_0024,sbm,directed,sfdp,readable,sequential,True,13,28,1,0,18,1.31,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0024_sfdp.png,3595,2178,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",28,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,31,,stop,7695,255,120.33,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E2, E3)
+(E2, E9)
+(E2, E5)
+(E2, E11)
+(E8, E2)
+(E8, E3)
+(E8, E9)
+(E8, E5)
+(E8, E6)
+(E11, E6)
+(E12, E8)
+(E12, E11)
+(E12, E13)
+(E13, E7)
+(E13, E6)
+(E13, E5)
+(E13, E9)
+(E6, E8)
+(E6, E5)
+(E6, E13)
+(E9, E5)
+(E5, E9)
+(E5, E10)
+(E10, E5)
+(E7, E5)
+(E7, E9)
+(E7, E10)
+(E4, E7)
+(E4, E13)
+(E4, E5)
+
+Answer: 31",31,True,False,,,,,,3.0,3.0,>20
+B_sbm_directed_0029_sfdp_edge_number_query,B_sbm_directed_0029_sfdp,B,sbm_directed_0029,sbm,directed,sfdp,readable,sequential,True,13,22,1,0,2,1.16,data\generated\readability\images\B\sbm_directed\B_sbm_directed_0029_sfdp.png,3318,2636,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",22,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,22,,stop,8607,190,112.45,,"Based on the provided graph, here are the edges listed one per line:
+
+(E8, E5)
+(E8, E12)
+(E5, E1)
+(E5, E6)
+(E5, E12)
+(E1, E6)
+(E6, E1)
+(E6, E4)
+(E13, E6)
+(E13, E2)
+(E2, E1)
+(E10, E5)
+(E10, E2)
+(E10, E9)
+(E7, E12)
+(E7, E11)
+(E7, E4)
+(E7, E10)
+(E3, E12)
+(E3, E7)
+(E11, E5)
+(E11, E12)
+
+Answer: 22",22,True,True,,,,,,0.0,0.0,>20
+B_sfn_directed_0001_sfdp_edge_number_query,B_sfn_directed_0001_sfdp,B,sfn_directed_0001,sfn,directed,sfdp,readable,sequential,True,15,20,0,0,4,1.24,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0001_sfdp.png,4018,2771,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",20,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,19,,stop,11041,162,85.01,,"Based on the provided graph, here are the edges listed one per line:
+
+(E13, E4)
+(E7, E4)
+(E2, E4)
+(E5, E4)
+(E11, E5)
+(E5, E10)
+(E15, E10)
+(E6, E5)
+(E6, E2)
+(E1, E2)
+(E2, E3)
+(E1, E3)
+(E3, E1)
+(E8, E3)
+(E3, E9)
+(E6, E1)
+(E1, E6)
+(E14, E1)
+(E6, E12)
+
+Answer: 19",19,True,False,,,,,,-1.0,1.0,10-20
+B_sfn_directed_0003_sfdp_edge_number_query,B_sfn_directed_0003_sfdp,B,sfn_directed_0003,sfn,directed,sfdp,readable,sequential,True,11,13,0,0,0,2.06,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0003_sfdp.png,3681,2634,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,9509,115,62.31,,"Based on the provided graph, here are the edges listed one per line:
+
+(E8, E1)
+(E6, E1)
+(E11, E9)
+(E9, E1)
+(E7, E4)
+(E4, E1)
+(E5, E4)
+(E2, E1)
+(E1, E2)
+(E2, E9)
+(E2, E3)
+(E3, E1)
+(E10, E3)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0002_sfdp_edge_number_query,B_sfn_directed_0002_sfdp,B,sfn_directed_0002,sfn,directed,sfdp,readable,sequential,True,13,19,0,0,2,1.48,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0002_sfdp.png,3587,2777,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",19,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,9823,144,70.08,,"Based on the provided graph image, here is the list of edges:
+
+(E7, E6)
+(E7, E3)
+(E13, E3)
+(E12, E3)
+(E6, E3)
+(E6, E2)
+(E5, E3)
+(E5, E2)
+(E11, E2)
+(E10, E2)
+(E3, E2)
+(E3, E1)
+(E3, E8)
+(E1, E2)
+(E1, E8)
+(E1, E4)
+(E9, E4)
+
+Answer: 17",17,True,False,,,,,,-2.0,2.0,10-20
+B_sfn_directed_0004_sfdp_edge_number_query,B_sfn_directed_0004_sfdp,B,sfn_directed_0004,sfn,directed,sfdp,readable,sequential,True,14,17,0,0,0,1.9,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0004_sfdp.png,3592,2599,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,9151,147,72.9,,"Based on the provided graph, here are the edges listed one per line:
+
+(E8, E1)
+(E13, E1)
+(E3, E1)
+(E1, E2)
+(E2, E1)
+(E11, E2)
+(E12, E2)
+(E2, E3)
+(E12, E3)
+(E14, E3)
+(E5, E3)
+(E4, E3)
+(E9, E3)
+(E3, E6)
+(E6, E3)
+(E7, E6)
+(E9, E10)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0005_sfdp_edge_number_query,B_sfn_directed_0005_sfdp,B,sfn_directed_0005,sfn,directed,sfdp,readable,sequential,True,15,18,0,0,0,1.53,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0005_sfdp.png,3190,2317,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,7279,165,63.94,,"Based on the provided graph image, here are the edges listed one per line in the form (start node, end node):
+
+(E15, E3)
+(E8, E3)
+(E9, E3)
+(E12, E3)
+(E11, E3)
+(E13, E3)
+(E3, E1)
+(E3, E2)
+(E1, E2)
+(E5, E1)
+(E6, E1)
+(E6, E2)
+(E6, E5)
+(E7, E2)
+(E10, E2)
+(E10, E4)
+(E2, E4)
+(E14, E4)
+
+Answer: 18",18,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0008_sfdp_edge_number_query,B_sfn_directed_0008_sfdp,B,sfn_directed_0008,sfn,directed,sfdp,readable,sequential,True,8,8,0,0,0,2.44,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0008_sfdp.png,3142,2441,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,7527,77,21.98,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E3)
+(E8, E3)
+(E3, E1)
+(E1, E2)
+(E2, E3)
+(E6, E2)
+(E4, E1)
+(E7, E4)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0006_sfdp_edge_number_query,B_sfn_directed_0006_sfdp,B,sfn_directed_0006,sfn,directed,sfdp,readable,sequential,True,14,18,0,0,0,1.87,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0006_sfdp.png,3308,2444,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",18,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,18,,stop,7907,163,50.86,,"Based on the provided graph, here are the edges listed one per line in the form (start node, end node):
+
+(E10, E1)
+(E9, E1)
+(E12, E1)
+(E7, E1)
+(E13, E1)
+(E5, E1)
+(E3, E1)
+(E1, E2)
+(E2, E1)
+(E14, E2)
+(E2, E3)
+(E3, E2)
+(E11, E3)
+(E3, E4)
+(E5, E4)
+(E8, E4)
+(E6, E4)
+(E11, E4)
+
+Answer: 18",18,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0007_sfdp_edge_number_query,B_sfn_directed_0007_sfdp,B,sfn_directed_0007,sfn,directed,sfdp,readable,sequential,True,13,17,0,0,1,1.45,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0007_sfdp.png,3453,2852,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,9691,156,42.28,,"Based on the provided graph image, here are the edges listed one per line in the format (start node, end node):
+
+(E9, E3)
+(E5, E3)
+(E8, E3)
+(E12, E3)
+(E12, E4)
+(E3, E4)
+(E3, E1)
+(E6, E2)
+(E6, E4)
+(E11, E2)
+(E10, E2)
+(E2, E3)
+(E2, E1)
+(E1, E2)
+(E1, E4)
+(E7, E4)
+(E13, E4)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0011_sfdp_edge_number_query,B_sfn_directed_0011_sfdp,B,sfn_directed_0011,sfn,directed,sfdp,readable,sequential,True,8,9,0,0,1,2.52,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0011_sfdp.png,2676,2282,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,6043,85,19.52,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E1, E2)
+(E2, E3)
+(E6, E3)
+(E4, E3)
+(E7, E3)
+(E5, E3)
+(E5, E1)
+(E8, E3)
+(E3, E1)
+
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0012_sfdp_edge_number_query,B_sfn_directed_0012_sfdp,B,sfn_directed_0012,sfn,directed,sfdp,readable,sequential,True,7,7,0,0,0,2.3,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0012_sfdp.png,3346,1931,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,6379,70,16.35,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E1)
+(E1, E2)
+(E2, E3)
+(E3, E1)
+(E3, E4)
+(E5, E4)
+(E6, E3)
+
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0009_sfdp_edge_number_query,B_sfn_directed_0009_sfdp,B,sfn_directed_0009,sfn,directed,sfdp,readable,sequential,True,14,17,0,0,5,1.6800000000000002,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0009_sfdp.png,3737,2208,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,16,,stop,8152,139,38.47,,"Based on the provided graph, here are the edges listed one per line:
+
+(E12, E1)
+(E9, E2)
+(E13, E2)
+(E14, E2)
+(E8, E2)
+(E8, E1)
+(E7, E2)
+(E7, E1)
+(E1, E2)
+(E3, E1)
+(E3, E2)
+(E6, E11)
+(E6, E3)
+(E10, E3)
+(E5, E3)
+(E4, E3)
+
+Answer: 16",16,True,False,,,,,,-1.0,1.0,10-20
+B_sfn_directed_0010_sfdp_edge_number_query,B_sfn_directed_0010_sfdp,B,sfn_directed_0010,sfn,directed,sfdp,readable,sequential,True,13,16,0,0,0,2.11,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0010_sfdp.png,3575,2559,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",16,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,16,,stop,9039,139,37.57,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E12, E2)
+(E9, E3)
+(E11, E3)
+(E2, E3)
+(E2, E5)
+(E8, E5)
+(E10, E5)
+(E7, E5)
+(E1, E5)
+(E1, E2)
+(E1, E3)
+(E3, E1)
+(E6, E3)
+(E6, E1)
+(E4, E1)
+(E13, E1)
+
+Answer: 16",16,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0013_sfdp_edge_number_query,B_sfn_directed_0013_sfdp,B,sfn_directed_0013,sfn,directed,sfdp,readable,sequential,True,11,14,0,0,2,2.18,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0013_sfdp.png,3101,2997,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,9197,123,47.59,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E9)
+(E4, E3)
+(E4, E2)
+(E10, E3)
+(E7, E3)
+(E7, E2)
+(E1, E3)
+(E1, E8)
+(E1, E6)
+(E1, E2)
+(E2, E3)
+(E2, E1)
+(E5, E2)
+(E11, E2)
+
+Answer: 14",14,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0014_sfdp_edge_number_query,B_sfn_directed_0014_sfdp,B,sfn_directed_0014,sfn,directed,sfdp,readable,sequential,True,9,12,0,0,3,2.08,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0014_sfdp.png,3523,1973,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6899,106,46.32,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E1)
+(E5, E1)
+(E5, E2)
+(E9, E1)
+(E8, E1)
+(E2, E1)
+(E1, E2)
+(E6, E1)
+(E6, E2)
+(E6, E7)
+(E4, E2)
+(E2, E3)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0018_sfdp_edge_number_query,B_sfn_directed_0018_sfdp,B,sfn_directed_0018,sfn,directed,sfdp,readable,sequential,True,7,8,0,0,0,2.58,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0018_sfdp.png,2858,1501,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,4262,78,38.6,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E5, E2)
+(E7, E2)
+(E2, E3)
+(E3, E2)
+(E3, E1)
+(E1, E2)
+(E6, E1)
+(E4, E1)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0016_sfdp_edge_number_query,B_sfn_directed_0016_sfdp,B,sfn_directed_0016,sfn,directed,sfdp,readable,sequential,True,8,10,0,0,2,2.34,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0016_sfdp.png,3266,1937,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,6301,92,51.58,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E2)
+(E6, E2)
+(E1, E2)
+(E7, E2)
+(E3, E2)
+(E4, E1)
+(E8, E1)
+(E7, E1)
+(E3, E1)
+(E2, E3)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0015_sfdp_edge_number_query,B_sfn_directed_0015_sfdp,B,sfn_directed_0015,sfn,directed,sfdp,readable,sequential,True,12,14,0,0,0,1.78,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0015_sfdp.png,3152,2445,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,7527,124,63.64,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E12, E2)
+(E10, E2)
+(E8, E2)
+(E5, E2)
+(E5, E4)
+(E2, E4)
+(E2, E3)
+(E1, E2)
+(E1, E3)
+(E3, E1)
+(E1, E11)
+(E9, E3)
+(E6, E3)
+(E7, E3)
+
+Answer: 14",14,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0017_sfdp_edge_number_query,B_sfn_directed_0017_sfdp,B,sfn_directed_0017,sfn,directed,sfdp,readable,sequential,True,11,12,0,0,0,2.25,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0017_sfdp.png,2779,2795,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,7648,109,60.38,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E5, E1)
+(E6, E1)
+(E9, E1)
+(E3, E1)
+(E8, E1)
+(E1, E2)
+(E1, E4)
+(E1, E7)
+(E11, E3)
+(E2, E3)
+(E2, E4)
+(E10, E4)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0020_sfdp_edge_number_query,B_sfn_directed_0020_sfdp,B,sfn_directed_0020,sfn,directed,sfdp,readable,sequential,True,7,8,0,0,0,2.31,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0020_sfdp.png,3645,1710,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,6121,78,31.14,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E1)
+(E5, E1)
+(E7, E5)
+(E1, E3)
+(E1, E2)
+(E3, E1)
+(E4, E3)
+(E2, E3)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0021_sfdp_edge_number_query,B_sfn_directed_0021_sfdp,B,sfn_directed_0021,sfn,directed,sfdp,readable,sequential,True,7,7,0,0,0,2.5,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0021_sfdp.png,2237,2411,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,5329,71,24.4,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E6, E1)
+(E4, E1)
+(E5, E1)
+(E7, E1)
+(E3, E1)
+(E1, E2)
+(E2, E3)
+
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0023_sfdp_edge_number_query,B_sfn_directed_0023_sfdp,B,sfn_directed_0023,sfn,directed,sfdp,readable,sequential,True,8,8,0,0,0,2.56,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0023_sfdp.png,2450,2514,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,6162,78,39.51,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E8, E1)
+(E5, E1)
+(E4, E1)
+(E1, E2)
+(E3, E1)
+(E6, E3)
+(E2, E3)
+(E7, E2)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0019_sfdp_edge_number_query,B_sfn_directed_0019_sfdp,B,sfn_directed_0019,sfn,directed,sfdp,readable,sequential,True,14,17,0,0,0,1.69,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0019_sfdp.png,3496,2295,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,7927,150,83.85,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E2)
+(E8, E2)
+(E5, E2)
+(E7, E2)
+(E9, E2)
+(E12, E2)
+(E1, E2)
+(E2, E3)
+(E3, E2)
+(E12, E3)
+(E1, E3)
+(E3, E1)
+(E3, E6)
+(E1, E10)
+(E1, E13)
+(E11, E10)
+(E14, E10)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0022_sfdp_edge_number_query,B_sfn_directed_0022_sfdp,B,sfn_directed_0022,sfn,directed,sfdp,readable,sequential,True,11,15,0,0,1,1.56,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0022_sfdp.png,3508,2314,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,7999,129,60.57,,"Based on the provided graph, here are the edges listed one per line:
+
+(E7, E3)
+(E8, E3)
+(E10, E3)
+(E6, E3)
+(E6, E1)
+(E1, E3)
+(E3, E1)
+(E1, E2)
+(E2, E3)
+(E2, E4)
+(E11, E2)
+(E5, E3)
+(E5, E4)
+(E1, E4)
+(E9, E4)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0024_sfdp_edge_number_query,B_sfn_directed_0024_sfdp,B,sfn_directed_0024,sfn,directed,sfdp,readable,sequential,True,7,9,0,0,3,2.18,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0024_sfdp.png,2776,1924,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,5299,84,57.58,,"Based on the provided graph, here are the edges listed one per line:
+
+(E3, E4)
+(E3, E5)
+(E1, E4)
+(E1, E5)
+(E1, E2)
+(E3, E1)
+(E2, E3)
+(E6, E3)
+(E7, E1)
+
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_ba_directed_0020_sfdp_edge_number_query,B_ba_directed_0020_sfdp,B,ba_directed_0020,ba,directed,sfdp,readable,sequential,True,12,27,2,0,22,1.43,data\generated\readability\images\B\ba_directed\B_ba_directed_0020_sfdp.png,2755,1976,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",27,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,28,,stop,5411,229,104.2,,"Based on the provided graph, here are the edges listed one per line:
+
+(E10, E12)
+(E10, E2)
+(E11, E10)
+(E11, E8)
+(E11, E6)
+(E8, E10)
+(E8, E2)
+(E8, E6)
+(E8, E5)
+(E3, E12)
+(E3, E6)
+(E3, E5)
+(E3, E1)
+(E2, E9)
+(E2, E6)
+(E6, E10)
+(E6, E5)
+(E4, E9)
+(E4, E6)
+(E4, E5)
+(E4, E1)
+(E5, E6)
+(E5, E1)
+(E5, E7)
+(E1, E7)
+(E12, E6)
+(E9, E1)
+(E7, E6)
+
+Answer: 28",28,True,False,,,,,,1.0,1.0,>20
+B_sfn_directed_0026_sfdp_edge_number_query,B_sfn_directed_0026_sfdp,B,sfn_directed_0026,sfn,directed,sfdp,readable,sequential,True,11,14,0,0,0,1.87,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0026_sfdp.png,3225,2100,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6745,108,55.99,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E2)
+(E6, E2)
+(E10, E2)
+(E5, E2)
+(E8, E2)
+(E7, E2)
+(E2, E3)
+(E2, E1)
+(E2, E4)
+(E3, E1)
+(E4, E1)
+(E9, E3)
+
+Answer: 12",12,True,False,,,,,,-2.0,2.0,10-20
+B_sfn_directed_0025_sfdp_edge_number_query,B_sfn_directed_0025_sfdp,B,sfn_directed_0025,sfn,directed,sfdp,readable,sequential,True,9,12,0,0,0,2.73,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0025_sfdp.png,2966,2503,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,7333,116,58.45,,"Based on the provided graph image, here are the edges listed one per line in the form (start node, end node):
+
+(E8, E1)
+(E5, E1)
+(E7, E1)
+(E1, E2)
+(E2, E1)
+(E1, E3)
+(E3, E1)
+(E2, E3)
+(E3, E2)
+(E6, E2)
+(E9, E2)
+(E4, E3)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0029_sfdp_edge_number_query,B_sfn_directed_0029_sfdp,B,sfn_directed_0029,sfn,directed,sfdp,readable,sequential,True,8,9,0,0,0,2.3,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0029_sfdp.png,3013,1740,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,5155,84,29.48,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E3)
+(E6, E3)
+(E4, E3)
+(E7, E3)
+(E2, E3)
+(E3, E1)
+(E1, E3)
+(E1, E2)
+(E8, E1)
+
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_sfn_directed_0027_sfdp_edge_number_query,B_sfn_directed_0027_sfdp,B,sfn_directed_0027,sfn,directed,sfdp,readable,sequential,True,13,17,0,0,2,1.58,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0027_sfdp.png,4384,2652,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",17,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,17,,stop,11450,146,75.41,,"Based on the provided graph, here are the edges listed one per line:
+
+(E11, E1)
+(E8, E1)
+(E6, E1)
+(E4, E1)
+(E4, E2)
+(E4, E10)
+(E5, E1)
+(E5, E2)
+(E2, E1)
+(E1, E2)
+(E9, E1)
+(E9, E3)
+(E3, E1)
+(E2, E3)
+(E12, E3)
+(E12, E13)
+(E7, E2)
+
+Answer: 17",17,True,True,,,,,,0.0,0.0,10-20
+B_sfn_directed_0028_sfdp_edge_number_query,B_sfn_directed_0028_sfdp,B,sfn_directed_0028,sfn,directed,sfdp,readable,sequential,True,11,13,0,0,0,2.26,data\generated\readability\images\B\sfn_directed\B_sfn_directed_0028_sfdp.png,3065,2443,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,7375,125,47.58,,"Based on the provided graph image, here are the edges listed one per line in the form (start node, end node):
+
+(E8, E3)
+(E6, E3)
+(E11, E3)
+(E5, E3)
+(E5, E1)
+(E10, E1)
+(E4, E1)
+(E3, E1)
+(E1, E3)
+(E3, E9)
+(E2, E3)
+(E1, E2)
+(E7, E2)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0000_sfdp_edge_number_query,B_star_directed_0000_sfdp,B,star_directed_0000,star,directed,sfdp,readable,sequential,True,15,14,0,0,0,1.839999999999999,data\generated\readability\images\B\star_directed\B_star_directed_0000_sfdp.png,2689,2632,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6967,127,40.29,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E3)
+(E1, E4)
+(E1, E5)
+(E6, E1)
+(E1, E7)
+(E8, E1)
+(E9, E1)
+(E1, E10)
+(E11, E1)
+(E12, E1)
+(E13, E1)
+(E1, E14)
+(E1, E15)
+
+Answer: 15",15,True,False,,,,,,1.0,1.0,10-20
+B_star_directed_0001_sfdp_edge_number_query,B_star_directed_0001_sfdp,B,star_directed_0001,star,directed,sfdp,readable,sequential,True,14,13,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0001_sfdp.png,2687,2630,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,6967,118,32.12,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E3)
+(E4, E1)
+(E1, E5)
+(E1, E6)
+(E1, E7)
+(E8, E1)
+(E1, E9)
+(E1, E10)
+(E1, E11)
+(E12, E1)
+(E13, E1)
+(E14, E1)
+
+Answer: 14",14,True,False,,,,,,1.0,1.0,10-20
+B_star_directed_0005_sfdp_edge_number_query,B_star_directed_0005_sfdp,B,star_directed_0005,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0005_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,94,30.21,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E4)
+(E9, E1)
+(E1, E8)
+(E5, E1)
+(E7, E1)
+(E1, E3)
+(E1, E11)
+(E1, E10)
+(E1, E6)
+(E1, E2)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0002_sfdp_edge_number_query,B_star_directed_0002_sfdp,B,star_directed_0002,star,directed,sfdp,readable,sequential,True,13,12,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0002_sfdp.png,2647,2296,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6055,109,33.76,,"Based on the provided image, here are the edges in the graph:
+
+(E1, E5)
+(E1, E2)
+(E1, E4)
+(E1, E9)
+(E7, E1)
+(E1, E8)
+(E6, E1)
+(E1, E10)
+(E1, E11)
+(E13, E1)
+(E12, E1)
+(E1, E3)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0004_sfdp_edge_number_query,B_star_directed_0004_sfdp,B,star_directed_0004,star,directed,sfdp,readable,sequential,True,14,13,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0004_sfdp.png,2687,2630,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,6967,118,38.76,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E3)
+(E1, E5)
+(E1, E7)
+(E1, E11)
+(E1, E12)
+(E1, E14)
+(E4, E1)
+(E10, E1)
+(E13, E1)
+(E6, E1)
+(E9, E1)
+(E8, E1)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0003_sfdp_edge_number_query,B_star_directed_0003_sfdp,B,star_directed_0003,star,directed,sfdp,readable,sequential,True,15,14,0,0,0,1.839999999999999,data\generated\readability\images\B\star_directed\B_star_directed_0003_sfdp.png,2689,2632,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6967,126,39.03,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E3)
+(E1, E4)
+(E1, E5)
+(E6, E1)
+(E1, E7)
+(E8, E1)
+(E1, E9)
+(E1, E10)
+(E1, E11)
+(E1, E12)
+(E13, E1)
+(E1, E14)
+(E15, E1)
+
+Answer: 15",15,True,False,,,,,,1.0,1.0,10-20
+B_star_directed_0007_sfdp_edge_number_query,B_star_directed_0007_sfdp,B,star_directed_0007,star,directed,sfdp,readable,sequential,True,12,11,0,0,0,2.14,data\generated\readability\images\B\star_directed\B_star_directed_0007_sfdp.png,2543,2316,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",11,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,11,,stop,5767,101,23.21,,"Based on the provided graph image, here is the list of edges:
+
+(E2, E1)
+(E4, E1)
+(E5, E1)
+(E9, E1)
+(E1, E3)
+(E7, E1)
+(E12, E1)
+(E1, E8)
+(E11, E1)
+(E1, E10)
+(E6, E1)
+
+Answer: 11",11,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0011_sfdp_edge_number_query,B_star_directed_0011_sfdp,B,star_directed_0011,star,directed,sfdp,readable,sequential,True,8,7,0,0,0,3.06,data\generated\readability\images\B\star_directed\B_star_directed_0011_sfdp.png,2315,2247,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,5119,54,29.54,,"(E2, E1)
+(E8, E1)
+(E1, E3)
+(E1, E7)
+(E5, E1)
+(E1, E4)
+(E1, E6)
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0006_sfdp_edge_number_query,B_star_directed_0006_sfdp,B,star_directed_0006,star,directed,sfdp,readable,sequential,True,16,15,0,0,0,1.62,data\generated\readability\images\B\star_directed\B_star_directed_0006_sfdp.png,2603,2497,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6397,134,44.04,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E3)
+(E1, E5)
+(E1, E6)
+(E1, E11)
+(E1, E13)
+(E1, E14)
+(E4, E1)
+(E10, E1)
+(E12, E1)
+(E16, E1)
+(E8, E1)
+(E9, E1)
+(E7, E1)
+(E15, E1)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0010_sfdp_edge_number_query,B_star_directed_0010_sfdp,B,star_directed_0010,star,directed,sfdp,readable,sequential,True,8,7,0,0,0,3.05,data\generated\readability\images\B\star_directed\B_star_directed_0010_sfdp.png,2306,2248,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,5119,71,34.55,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E1)
+(E5, E1)
+(E1, E7)
+(E1, E3)
+(E8, E1)
+(E1, E2)
+(E1, E6)
+
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0008_sfdp_edge_number_query,B_star_directed_0008_sfdp,B,star_directed_0008,star,directed,sfdp,readable,sequential,True,16,15,0,0,0,1.62,data\generated\readability\images\B\star_directed\B_star_directed_0008_sfdp.png,2603,2497,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6397,134,56.18,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E3)
+(E1, E5)
+(E1, E16)
+(E1, E14)
+(E1, E15)
+(E1, E6)
+(E1, E9)
+(E1, E7)
+(E1, E13)
+(E8, E1)
+(E12, E1)
+(E11, E1)
+(E10, E1)
+(E2, E1)
+(E4, E1)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0013_sfdp_edge_number_query,B_star_directed_0013_sfdp,B,star_directed_0013,star,directed,sfdp,readable,sequential,True,9,8,0,0,0,2.68,data\generated\readability\images\B\star_directed\B_star_directed_0013_sfdp.png,2319,2235,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,5119,76,48.83,,"Based on the provided image, here are the edges in the graph:
+
+(E8, E1)
+(E2, E1)
+(E1, E9)
+(E1, E6)
+(E3, E1)
+(E1, E4)
+(E1, E7)
+(E5, E1)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0015_sfdp_edge_number_query,B_star_directed_0015_sfdp,B,star_directed_0015,star,directed,sfdp,readable,sequential,True,9,8,0,0,0,2.69,data\generated\readability\images\B\star_directed\B_star_directed_0015_sfdp.png,2344,2271,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,5262,61,28.16,,"(E1, E2)
+(E1, E4)
+(E1, E5)
+(E1, E6)
+(E1, E9)
+(E3, E1)
+(E7, E1)
+(E8, E1)
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0014_sfdp_edge_number_query,B_star_directed_0014_sfdp,B,star_directed_0014,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0014_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,95,48.88,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E2, E1)
+(E1, E4)
+(E9, E1)
+(E8, E1)
+(E1, E7)
+(E6, E1)
+(E1, E10)
+(E11, E1)
+(E1, E3)
+(E1, E5)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0009_sfdp_edge_number_query,B_star_directed_0009_sfdp,B,star_directed_0009,star,directed,sfdp,readable,sequential,True,15,14,0,0,0,1.839999999999999,data\generated\readability\images\B\star_directed\B_star_directed_0009_sfdp.png,2689,2632,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",14,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,20,,stop,6967,170,68.07,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E3, E1)
+(E4, E1)
+(E5, E1)
+(E6, E1)
+(E7, E1)
+(E8, E1)
+(E9, E1)
+(E10, E1)
+(E11, E1)
+(E12, E1)
+(E13, E1)
+(E14, E1)
+(E15, E1)
+(E1, E3)
+(E1, E4)
+(E1, E6)
+(E1, E8)
+(E1, E12)
+(E1, E13)
+
+Answer: 20",20,True,False,,,,,,6.0,6.0,10-20
+B_star_directed_0016_sfdp_edge_number_query,B_star_directed_0016_sfdp,B,star_directed_0016,star,directed,sfdp,readable,sequential,True,9,8,0,0,0,2.66,data\generated\readability\images\B\star_directed\B_star_directed_0016_sfdp.png,2244,2162,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,4839,78,34.34,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E2, E1)
+(E6, E1)
+(E9, E1)
+(E1, E4)
+(E8, E1)
+(E5, E1)
+(E1, E3)
+(E7, E1)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0012_sfdp_edge_number_query,B_star_directed_0012_sfdp,B,star_directed_0012,star,directed,sfdp,readable,sequential,True,14,13,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0012_sfdp.png,2687,2630,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,13,,stop,6967,119,61.01,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E10, E1)
+(E1, E5)
+(E1, E4)
+(E2, E1)
+(E3, E1)
+(E8, E1)
+(E1, E9)
+(E1, E7)
+(E1, E6)
+(E14, E1)
+(E12, E1)
+(E1, E13)
+(E1, E11)
+
+Answer: 13",13,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0017_sfdp_edge_number_query,B_star_directed_0017_sfdp,B,star_directed_0017,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0017_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,94,38.29,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E1)
+(E2, E1)
+(E5, E1)
+(E3, E1)
+(E1, E11)
+(E1, E10)
+(E6, E1)
+(E1, E7)
+(E1, E8)
+(E1, E9)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0018_sfdp_edge_number_query,B_star_directed_0018_sfdp,B,star_directed_0018,star,directed,sfdp,readable,sequential,True,13,12,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0018_sfdp.png,2647,2296,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6055,110,45.69,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E1)
+(E2, E1)
+(E4, E1)
+(E3, E1)
+(E12, E1)
+(E13, E1)
+(E11, E1)
+(E1, E10)
+(E1, E6)
+(E1, E7)
+(E1, E9)
+(E8, E1)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0020_sfdp_edge_number_query,B_star_directed_0020_sfdp,B,star_directed_0020,star,directed,sfdp,readable,sequential,True,9,8,0,0,0,2.719999999999999,data\generated\readability\images\B\star_directed\B_star_directed_0020_sfdp.png,2389,2318,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,5479,77,36.85,,"Based on the provided graph, here are the edges listed one per line:
+
+(E5, E1)
+(E4, E1)
+(E1, E6)
+(E1, E2)
+(E1, E9)
+(E1, E8)
+(E1, E3)
+(E7, E1)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0019_sfdp_edge_number_query,B_star_directed_0019_sfdp,B,star_directed_0019,star,directed,sfdp,readable,sequential,True,12,11,0,0,0,2.14,data\generated\readability\images\B\star_directed\B_star_directed_0019_sfdp.png,2543,2316,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",11,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,11,,stop,5767,102,40.57,,"Based on the provided graph, here are the edges listed one per line:
+
+(E1, E2)
+(E3, E1)
+(E1, E5)
+(E1, E4)
+(E1, E7)
+(E8, E1)
+(E6, E1)
+(E10, E1)
+(E11, E1)
+(E1, E12)
+(E1, E9)
+
+Answer: 11",11,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0025_sfdp_edge_number_query,B_star_directed_0025_sfdp,B,star_directed_0025,star,directed,sfdp,readable,sequential,True,8,7,0,0,0,3.07,data\generated\readability\images\B\star_directed\B_star_directed_0025_sfdp.png,2332,2244,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",7,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,7,,stop,5189,69,35.31,,"Based on the provided image, here are the edges in the graph:
+
+(E6, E1)
+(E2, E1)
+(E1, E8)
+(E3, E1)
+(E7, E1)
+(E1, E4)
+(E5, E1)
+
+Answer: 7",7,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0021_sfdp_edge_number_query,B_star_directed_0021_sfdp,B,star_directed_0021,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0021_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,95,50.96,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E4, E1)
+(E9, E1)
+(E8, E1)
+(E2, E1)
+(E5, E1)
+(E1, E7)
+(E1, E3)
+(E1, E11)
+(E1, E10)
+(E1, E6)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0023_sfdp_edge_number_query,B_star_directed_0023_sfdp,B,star_directed_0023,star,directed,sfdp,readable,sequential,True,10,9,0,0,0,2.2800000000000002,data\generated\readability\images\B\star_directed\B_star_directed_0023_sfdp.png,2476,2336,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",9,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,9,,stop,5700,84,46.57,,"Based on the provided image, here are the edges in the graph:
+
+(E5, E1)
+(E3, E1)
+(E10, E1)
+(E6, E1)
+(E1, E7)
+(E8, E1)
+(E9, E1)
+(E4, E1)
+(E1, E2)
+
+Answer: 9",9,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0022_sfdp_edge_number_query,B_star_directed_0022_sfdp,B,star_directed_0022,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0022_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,94,55.31,,"Based on the provided graph, here are the edges listed one per line:
+
+(E4, E1)
+(E2, E1)
+(E5, E1)
+(E3, E1)
+(E1, E11)
+(E10, E1)
+(E1, E6)
+(E7, E1)
+(E1, E8)
+(E1, E9)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0024_sfdp_edge_number_query,B_star_directed_0024_sfdp,B,star_directed_0024,star,directed,sfdp,readable,sequential,True,14,13,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0024_sfdp.png,2687,2630,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",13,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,14,,stop,6967,117,53.49,,"Based on the provided image, here are the edges in the graph:
+
+(E1, E2)
+(E1, E3)
+(E1, E4)
+(E1, E5)
+(E6, E1)
+(E7, E1)
+(E1, E8)
+(E9, E1)
+(E10, E1)
+(E11, E1)
+(E1, E12)
+(E13, E1)
+(E1, E14)
+
+Answer: 14",14,True,False,,,,,,1.0,1.0,10-20
+B_star_directed_0029_sfdp_edge_number_query,B_star_directed_0029_sfdp,B,star_directed_0029,star,directed,sfdp,readable,sequential,True,9,8,0,0,0,2.67,data\generated\readability\images\B\star_directed\B_star_directed_0029_sfdp.png,2244,2162,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",8,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,8,,stop,4839,78,18.5,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E6)
+(E4, E1)
+(E1, E5)
+(E1, E7)
+(E1, E3)
+(E8, E1)
+(E1, E9)
+
+Answer: 8",8,True,True,,,,,,0.0,0.0,<10
+B_star_directed_0027_sfdp_edge_number_query,B_star_directed_0027_sfdp,B,star_directed_0027,star,directed,sfdp,readable,sequential,True,11,10,0,0,0,2.17,data\generated\readability\images\B\star_directed\B_star_directed_0027_sfdp.png,2448,2267,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",10,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,10,,stop,5475,95,32.16,,"Based on the provided graph image, here are the edges listed one per line:
+
+(E1, E2)
+(E1, E4)
+(E9, E1)
+(E1, E8)
+(E5, E1)
+(E1, E7)
+(E3, E1)
+(E1, E6)
+(E1, E11)
+(E1, E10)
+
+Answer: 10",10,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0026_sfdp_edge_number_query,B_star_directed_0026_sfdp,B,star_directed_0026,star,directed,sfdp,readable,sequential,True,13,12,0,0,0,2.04,data\generated\readability\images\B\star_directed\B_star_directed_0026_sfdp.png,2647,2296,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",12,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,12,,stop,6055,109,32.53,,"Based on the provided image, here are the edges in the graph:
+
+(E2, E1)
+(E4, E1)
+(E9, E1)
+(E7, E1)
+(E8, E1)
+(E1, E6)
+(E10, E1)
+(E11, E1)
+(E1, E13)
+(E1, E12)
+(E3, E1)
+(E1, E5)
+
+Answer: 12",12,True,True,,,,,,0.0,0.0,10-20
+B_star_directed_0028_sfdp_edge_number_query,B_star_directed_0028_sfdp,B,star_directed_0028,star,directed,sfdp,readable,sequential,True,16,15,0,0,0,1.62,data\generated\readability\images\B\star_directed\B_star_directed_0028_sfdp.png,2603,2497,EN,qa,edge_number_query,,"How many edges are there in this graph?
+Please provide the answer directly without the reasoning process.",15,cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4,15,,stop,6397,134,33.0,,"Based on the provided graph, here are the edges listed one per line:
+
+(E2, E1)
+(E4, E1)
+(E3, E1)
+(E5, E1)
+(E16, E1)
+(E14, E1)
+(E15, E1)
+(E6, E1)
+(E7, E1)
+(E1, E9)
+(E1, E8)
+(E1, E13)
+(E12, E1)
+(E11, E1)
+(E1, E10)
+
+Answer: 15",15,True,True,,,,,,0.0,0.0,10-20

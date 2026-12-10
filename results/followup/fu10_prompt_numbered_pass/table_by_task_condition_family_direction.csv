@@ -1,0 +1,11 @@
+task_short,condition,family,direction,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,C,ba,directed,30.0,40.0,1.13,0.47,40.0,20.0,,,,100.0
+EN,C,ba,undirected,30.0,56.67,1.1,-0.1,6.67,36.67,,,,100.0
+EN,C,er,directed,30.0,73.33,0.6,0.4,16.67,10.0,,,,100.0
+EN,C,er,undirected,30.0,73.33,0.4,-0.2,10.0,16.67,,,,100.0
+EN,C,sbm,directed,30.0,73.33,0.4,0.33,23.33,3.33,,,,100.0
+EN,C,sbm,undirected,30.0,86.67,0.13,-0.07,3.33,10.0,,,,100.0
+EN,C,sfn,directed,30.0,83.33,0.17,-0.17,0.0,16.67,,,,100.0
+EN,C,sfn,undirected,30.0,96.67,0.03,-0.03,0.0,3.33,,,,100.0
+EN,C,star,directed,30.0,100.0,0.0,0.0,0.0,0.0,,,,100.0
+EN,C,star,undirected,30.0,100.0,0.0,0.0,0.0,0.0,,,,100.0

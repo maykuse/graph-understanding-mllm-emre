@@ -1,0 +1,3 @@
+task_short,direction,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,directed,150.0,76.0,0.26,0.01,4.67,10.67,,,,91.33
+EN,undirected,150.0,75.33,0.61,-0.47,4.67,7.33,,,,87.33

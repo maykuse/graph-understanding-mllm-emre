@@ -1,0 +1,4 @@
+task_short,family,layout,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,star,fdp,268.0,100.0,0.0,0.0,0.0,0.0,,,,100.0
+EN,star,neato,268.0,99.63,0.0,0.0,0.37,0.0,,,,100.0
+EN,star,sfdp,268.0,99.25,0.01,0.01,0.75,0.0,,,,100.0

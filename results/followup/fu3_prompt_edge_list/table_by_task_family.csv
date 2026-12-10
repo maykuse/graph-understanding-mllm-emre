@@ -1,0 +1,6 @@
+task_short,family,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,ba,60.0,48.33,0.93,-0.43,16.67,35.0,,,,100.0
+EN,er,60.0,78.33,0.35,-0.18,6.67,15.0,,,,100.0
+EN,sbm,60.0,75.0,0.37,0.1,15.0,10.0,,,,100.0
+EN,sfn,60.0,83.33,0.2,-0.2,0.0,16.67,,,,100.0
+EN,star,60.0,86.67,0.18,0.18,13.33,0.0,,,,100.0

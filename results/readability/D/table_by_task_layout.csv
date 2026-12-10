@@ -1,0 +1,4 @@
+task_short,layout,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,fdp,1340.0,41.12,0.88,0.76,54.03,4.85,,,,100.0
+EN,neato,1340.0,45.52,0.85,0.72,49.1,5.37,,,,100.0
+EN,sfdp,1340.0,52.39,0.68,0.34,35.75,11.87,,,,100.0

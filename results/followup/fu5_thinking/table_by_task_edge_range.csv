@@ -1,0 +1,4 @@
+task_short,edge_range,samples,accuracy,mae,signed_error,overcount_pct,undercount_pct,nq_f1_official,nq_hits_at_1,nq_f1_fixed,parse_ok
+EN,<10,69.0,100.0,0.0,0.0,0.0,0.0,,,,100.0
+EN,10-20,172.0,92.44,0.08,0.01,4.65,2.91,,,,100.0
+EN,>20,59.0,33.9,1.02,-0.14,33.9,32.2,,,,100.0

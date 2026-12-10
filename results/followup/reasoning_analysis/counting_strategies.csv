@@ -1,0 +1,10 @@
+strategy,traces,share_pct,acc_when_used,acc_when_not,share_of_wrong_pct,mh_odds_ratio,p
+edge_enumeration,668,89.07,85.33,79.27,85.22,4.72,0.0
+node_based,510,68.0,78.82,97.08,93.91,0.38,0.04
+spatial_traversal,483,64.4,80.95,91.39,80.0,0.6,0.14
+degree_based,153,20.4,79.74,85.93,26.96,1.2,0.63
+topology_based,240,32.0,91.67,81.37,17.39,0.62,0.34
+label_based,9,1.2,66.67,84.89,2.61,0.26,0.1
+recount,145,19.33,74.48,87.11,32.17,0.96,0.99
+double_check,702,93.6,83.76,97.92,99.13,0.4,0.47
+revision,111,14.8,54.95,89.83,43.48,0.57,0.05

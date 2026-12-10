@@ -1,0 +1,1 @@
+task_short,task,query_id,structure,direction,graph_id,graph_image,image_path,format,expected,model,raw_response,finish_reason,prompt_tokens,completion_tokens,latency_seconds,error,parsed,parse_ok,correct,nq_precision,nq_recall,hits_at_1,nq_precision_fixed,nq_recall_fixed

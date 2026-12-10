@@ -1,0 +1,33 @@
+# Follow-up 24: topology-based prompt on all star graphs of condition B
+# (402 directed + 402 undirected images: 134 graphs x 3 layouts per direction).
+# Question (Sections 5.4 and 5.6): can the model be guided to use n - 1 edges for a star?
+# Reference: B with the plain question (results/readability/B), same images.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu24_topology_prompt_stars
+
+subset:
+  graphs_per_group: null
+  conditions: [B]
+  layouts: [neato, fdp, sfdp]
+  tasks: [edge_number_query]
+  families: [star]
+
+prompt: topology
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

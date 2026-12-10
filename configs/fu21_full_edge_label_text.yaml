@@ -1,0 +1,31 @@
+# Edge-label conditions Same-Edge-Label (F) and Numbered-Edges (G) (Section 5.4):
+# 4,020 images each, plain question.
+# Some answers were taken over from an earlier pilot run on identical images (field "reused_from").
+
+dataset_dir: data/generated/label_full_fgh
+output_dir: results/followup/fu21_full_edge_label_text
+
+subset:
+  graphs_per_group: null
+  conditions: [F, G]
+  layouts: [neato, fdp, sfdp]
+  tasks: [edge_number_query]
+
+prompt: question_only
+
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

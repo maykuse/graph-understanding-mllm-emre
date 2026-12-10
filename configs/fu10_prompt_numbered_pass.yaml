@@ -1,0 +1,30 @@
+# Numbered single pass (Section 5.7, Table 5.10): No-Edge-Labels (C), Subset-300, reasoning off.
+# The answer ends with "Answer: <number>"; only that number is scored.
+
+dataset_dir: data/generated/readability
+output_dir: results/followup/fu10_prompt_numbered_pass
+
+subset:
+  graphs_per_group: 30
+  conditions: [C]
+  layouts: [sfdp]
+  tasks: [edge_number_query]
+
+prompt: numbered_pass
+answer_marker: "Answer:"
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 2048     # the list can be long (up to ~40 edges)
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 300

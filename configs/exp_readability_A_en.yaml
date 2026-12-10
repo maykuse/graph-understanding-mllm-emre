@@ -1,0 +1,29 @@
+# Generated baseline (Section 5.2) and drawing conditions (Section 5.3): condition Default (A), EN, plain question.
+# 1,340 graphs x 3 layouts = 4,020 images.
+
+dataset_dir: data/generated/readability
+output_dir: results/readability/A
+
+subset:
+  graphs_per_group: null          # all graphs
+  conditions: [A]
+  layouts: [neato, fdp, sfdp]
+  tasks: [edge_number_query]
+
+prompt: question_only
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

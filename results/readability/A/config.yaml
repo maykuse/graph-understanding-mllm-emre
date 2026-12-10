@@ -1,0 +1,29 @@
+# Dataset 2, condition A: all five QA tasks on the whole dataset
+# (4,020 images x 5 tasks = 20,097 questions; EN answers from exp_readability_A_en.yaml are reused). Default prompt (question only).
+
+dataset_dir: data/generated/readability
+output_dir: results/readability/A
+
+subset:
+  graphs_per_group: null          # all graphs
+  conditions: [A]
+  layouts: [neato, fdp, sfdp]
+  tasks: [node_number_query, edge_number_query, directed_check, degree_query, neighbor_query]
+
+prompt: question_only
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120

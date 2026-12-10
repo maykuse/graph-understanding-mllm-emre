@@ -1,0 +1,44 @@
+# Dataset 2: readability and label study on the SAME graphs as Dataset 1.
+#
+# Five drawing conditions of every graph (1,340 graphs x 3 layouts = 4,020 images each):
+#   A  VGCure layout     E1..En   edge labels    reference (Dataset 1 geometry)
+#   B  readable layout   E1..En   edge labels    A vs B: does removing drawing errors help?
+#   C  B's positions     E1..En   no labels      B vs C: edge labels
+#   D  B's positions     letters  edge labels    B vs D: node-label shortcut
+#   E  B's positions     letters  no labels      2x2 with B, C, D
+#
+# Fixed in every image: node size (0.75 x 0.5 in ellipse), Times 14 font, line width,
+# arrowheads, white background, and resolution. Only node positions (A vs B) and the
+# label text (B-E) change.
+#
+# Resolution: 300 dpi, as in VGCure (and Dataset 1). A first version used 200 dpi to
+# save tokens, but at 200 dpi the thin top bar of Times "E" (and other hairlines) can
+# vanish depending on where a label lands on the pixel grid (measured: top-bar darkness
+# drops from 0.47 to 0.20 at some positions; stable 0.51-0.56 at 300 dpi). Cost: every
+# 1,024 pixels = 1 input token, so 300 dpi needs ~2.25x more tokens than 200 dpi.
+# Condition A at 300 dpi is the VGCure-style reference (equivalent to Dataset 1).
+
+output_dir: data/generated/readability
+graphs_path: data/generated/vgcure_style/graphs.jsonl   # same graphs as Dataset 1
+seed: 2026                                               # same seed -> same questions as Dataset 1
+
+layouts: [neato, fdp, sfdp]
+
+# Readable layout = first Graphviz seed (1, 2, 3, ...) whose drawing has no edge through
+# a node and no edges lying on top of each other. Crossings are NOT minimised, so graphs
+# keep their natural visual complexity; crossings are measured and stored per image.
+readable_layout:
+  max_seeds: 50     # give up after this many seeds and keep the one with fewest errors
+  sep: "+8"         # small extra space around nodes (points)
+
+style:
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {fixedsize: "true", width: "0.75", height: "0.5"}
+  edge: {}
+
+conditions:
+  A: {layout: vgcure,   node_labels: sequential, edge_labels: true}
+  B: {layout: readable, node_labels: sequential, edge_labels: true}
+  C: {layout: readable, node_labels: sequential, edge_labels: false}
+  D: {layout: readable, node_labels: letters,    edge_labels: true}
+  E: {layout: readable, node_labels: letters,    edge_labels: false}

@@ -1,0 +1,19 @@
+# Arrowhead and star conditions (Section 4.5), drawn at the positions of Readable (B):
+#   M  No-Arrows   directed graphs without arrowheads             670 graphs x 3 layouts = 2,010 images
+#   O  Hub-Last    stars with hub En and leaves E1..E(n-1)        268 graphs x 3 layouts =   804 images
+
+output_dir: data/generated/label_full
+graphs_path: data/generated/vgcure_style/graphs.jsonl
+layouts_path: data/generated/readability/layouts.jsonl
+seed: 2026
+graphs_per_group: null
+layouts: [neato, fdp, sfdp]
+
+style:   # identical to Datasets 2-4
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {fixedsize: "true", width: "0.75", height: "0.5"}
+  edge: {}
+
+conditions:
+  M: {edge_labels: true, only_direction: directed, edge_attrs: {arrowhead: none}}
+  O: {edge_labels: true, node_names: hub_last, only_family: star}

@@ -1,0 +1,29 @@
+# Dataset 1: VGCure-style graphs (our controllable stand-in for the VGCure benchmark).
+#
+# Graphs: VGCure Appendix A.1 generation, 5 synthetic families, directed + undirected.
+# Size:   VGCure's test set has 400 images per family and direction. We keep that
+#         total but spread it over 3 layouts: 134 graphs x 3 layouts = 402 images.
+#         Every graph is drawn in all 3 layouts, so layouts are compared on the same graphs.
+#         Total: 5 x 2 x 134 = 1,340 graphs -> 4,020 images.
+# Style:  matched by eye and by image size to the official VGCure images: Graphviz defaults
+#         (ellipse nodes, Times font, thin black straight lines), node names E1..En,
+#         edge names R1..R10, 300 dpi, white background, no resizing.
+#         overlap=false: nodes never overlap each other, but edges and edge labels can
+#         still cross nodes and each other, as in the official images. Without it, neato
+#         draws much smaller images with overlapping nodes (median width ~1,000 px vs
+#         ~2,100 px with it; official median ~2,600 px).
+
+output_dir: data/generated/vgcure_style
+seed: 2026
+
+families: [ba, er, sbm, sfn, star]
+directions: [directed, undirected]
+graphs_per_group: 134
+
+layouts: [neato, fdp, sfdp]
+
+style:
+  edge_labels: true
+  graph: {dpi: "300", bgcolor: white, overlap: "false"}
+  node: {}   # Graphviz defaults
+  edge: {}   # Graphviz defaults

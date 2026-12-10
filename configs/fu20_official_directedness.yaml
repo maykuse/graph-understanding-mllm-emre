@@ -1,0 +1,28 @@
+# DC on the official VGCure images (Section 5.1, Table 5.3): all 6,400 official images, asked
+# as a plain question like condition Default ("directed" or "undirected" at random, Yes/No
+# answer). Built by scripts/make_official_directedness.py.
+
+dataset_dir: data/generated/vgcure_official_dc
+output_dir: results/followup/fu20_official_directedness
+
+subset:
+  graphs_per_group: null
+  tasks: [directed_check]
+
+prompt: question_only
+
+model:
+  name: cyankiwi/Qwen3.8-Flash-Next-AWQ-INT4
+  api_key_env: MORPHEUS_API_KEY
+  base_url_env: MORPHEUS_BASE_URL
+
+inference:
+  temperature: 0.0
+  max_tokens: 1024
+  seed: 42
+  disable_thinking: true
+
+run:
+  concurrency: 8
+  max_retries: 3
+  timeout_seconds: 120
